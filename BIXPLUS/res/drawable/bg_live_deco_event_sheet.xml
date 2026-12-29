@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:topLeftRadius="@dimen/live_deco_event_sheet_radius" android:topRightRadius="@dimen/live_deco_event_sheet_radius" />
+    <solid android:color="@color/live_deco_event_sheet" />
+</shape>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/content_root" android:background="@color/black_window" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@drawable/fondo_combinado" android:layout_width="match_parent" android:layout_height="280.0dp" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/todo" android:paddingTop="16.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="16.0dp" android:paddingEnd="16.0dp">
+        <ImageButton android:id="@id/back" android:background="@drawable/bg_header_icon_button" android:focusable="true" android:clickable="true" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@null" android:scaleType="centerInside" />
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="14.0dp">
+            <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="@color/white" android:ellipsize="end" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Series" android:maxLines="1" />
+            <TextView android:textSize="12.0sp" android:textColor="#b5b0b6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="Explora todo el catálogo" />
+        </LinearLayout>
+    </LinearLayout>
+    <RelativeLayout android:id="@id/relativeCarga" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ProgressBar android:id="@id/progressCarga" android:layout_width="wrap_content" android:layout_height="wrap_content" android:indeterminate="true" android:indeterminateDrawable="@drawable/progress_custom" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/cargaContenido" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/todo">
+        <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/swipe_layout" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/adView">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView" android:padding="4.0dp" android:scrollbars="vertical" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:scrollingCache="false" />
+        </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+        <ProgressBar android:id="@id/item_progress_bar" android:padding="5.0dp" android:visibility="gone" android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_marginBottom="8.0dp" android:layout_above="@id/adView" android:layout_centerHorizontal="true" />
+        <RelativeLayout android:gravity="center" android:layout_gravity="center" android:id="@id/adView" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ad_banner_content_spacing" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/coordinator_lyt" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/view_empty_state_panel" />
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</RelativeLayout>

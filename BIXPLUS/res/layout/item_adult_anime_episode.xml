@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:focusable="true" android:clickable="true" android:layout_width="216.0dp" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="8.0dp" android:layout_marginEnd="14.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.cardview.widget.CardView android:id="@id/adult_anime_episode_thumbnail" android:layout_width="0.0dp" android:layout_height="0.0dp" app:cardBackgroundColor="@color/black_window" app:cardCornerRadius="8.0dp" app:cardElevation="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintDimensionRatio="16:9" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent" android:foreground="?selectableItemBackground">
+                <ImageView android:id="@id/adult_anime_episode_image" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/poster_placeholder" android:scaleType="centerCrop" android:importantForAccessibility="no" />
+                <ImageView android:layout_gravity="center" android:id="@id/adult_anime_episode_play" android:background="@drawable/bg_details_back_circle" android:padding="11.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_play_sencillo" android:importantForAccessibility="no" app:tint="@color/white" />
+                <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="@color/black" android:layout_gravity="start|top" android:id="@id/adult_anime_episode_state" android:background="@drawable/bg_slider_rating_chip" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/adult_anime_current" android:maxLines="1" android:importantForAccessibility="no" android:paddingStart="10.0dp" android:paddingEnd="10.0dp" android:layout_marginStart="8.0dp" />
+            </FrameLayout>
+        </androidx.cardview.widget.CardView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@color/white" android:ellipsize="end" android:id="@id/adult_anime_episode_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:maxLines="2" android:minLines="2" />
+</LinearLayout>

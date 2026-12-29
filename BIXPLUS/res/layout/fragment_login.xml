@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:padding="@dimen/spacing_mlarge" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Large" android:textStyle="bold" android:textColor="@color/colorPrimary" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_middle" android:layout_marginBottom="@dimen/spacing_xlarge" android:text="@string/signin" android:textAllCaps="true" />
+        <EditText android:id="@id/email" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/email" android:maxLines="1" android:singleLine="true" android:inputType="textEmailAddress" />
+        <View android:layout_width="0.0dp" android:layout_height="@dimen/spacing_mlarge" />
+        <EditText android:id="@id/password" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/password" android:maxLines="1" android:singleLine="true" android:inputType="textPassword" />
+        <View android:layout_width="0.0dp" android:layout_height="@dimen/spacing_mlarge" />
+        <Button android:textStyle="bold" android:textColor="@android:color/white" android:id="@id/signin" android:background="@drawable/btn_rounded_primary" android:layout_width="match_parent" android:layout_height="55.0dp" android:layout_marginLeft="-4.0dp" android:layout_marginRight="-4.0dp" android:text="@string/signin" android:textAllCaps="true" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_large" android:layout_marginBottom="@dimen/spacing_medium">
+            <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Subhead" android:textColor="@color/blue_grey_300" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="New user? " />
+            <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Subhead" android:textStyle="bold" android:textColor="@color/colorPrimary" android:id="@id/signup" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Sign Up" />
+        </LinearLayout>
+        <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Small" android:textStyle="bold" android:layout_gravity="center" android:id="@id/reset_pass" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="Forgot Password ?" />
+    </LinearLayout>
+</RelativeLayout>

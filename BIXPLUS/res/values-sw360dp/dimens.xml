@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="otp_box_height">64.0dp</dimen>
+    <dimen name="otp_box_width">48.0dp</dimen>
+    <dimen name="otp_separator_width">12.0dp</dimen>
+    <dimen name="otp_text_size">22.0sp</dimen>
+    <dimen name="screen_margin">24.0dp</dimen>
+    <dimen name="title_text_size">28.0sp</dimen>
+</resources>

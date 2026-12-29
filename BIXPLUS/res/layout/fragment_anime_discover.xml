@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/black_window" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:background="@drawable/fondo_combinado" android:layout_width="match_parent" android:layout_height="550.0dp" />
+    <LinearLayout android:orientation="vertical" android:id="@id/fullScreenBar" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="16.0dp" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="20.0dp" android:paddingEnd="20.0dp">
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="28.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/adult_discover_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/adult_anime_discover_title" />
+                <TextView android:textSize="13.0sp" android:textColor="#b5b0b6" android:id="@id/adult_discover_subtitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/adult_anime_discover_subtitle" />
+            </LinearLayout>
+            <ImageButton android:id="@id/buscar" android:background="@drawable/bg_header_icon_button" android:layout_width="44.0dp" android:layout_height="44.0dp" android:scaleType="centerInside" android:contentDescription="@string/search" android:layout_marginStart="16.0dp" app:srcCompat="@drawable/ic_search_white" />
+        </LinearLayout>
+        <HorizontalScrollView android:paddingBottom="12.0dp" android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:overScrollMode="never" android:paddingStart="20.0dp" android:paddingEnd="20.0dp">
+            <com.google.android.material.chip.ChipGroup android:id="@id/anime_explore_chips" android:layout_width="wrap_content" android:layout_height="wrap_content" app:chipSpacingHorizontal="8.0dp" app:singleLine="true" />
+        </HorizontalScrollView>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/anime_explore_category_status" android:paddingBottom="10.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="20.0dp" android:paddingEnd="20.0dp">
+            <ProgressBar android:id="@id/anime_explore_category_progress" android:layout_width="18.0dp" android:layout_height="18.0dp" android:indeterminate="true" android:indeterminateDrawable="@drawable/progress_bg" />
+            <TextView android:textSize="12.0sp" android:textColor="#b5b0b6" android:id="@id/anime_explore_category_message" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/adult_anime_categories_loading" android:layout_weight="1.0" android:layout_marginStart="8.0dp" />
+        </LinearLayout>
+        <androidx.fragment.app.FragmentContainerView android:id="@id/anime_explore_content" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+    </LinearLayout>
+</FrameLayout>

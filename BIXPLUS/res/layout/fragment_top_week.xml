@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:background="@drawable/bg_semi_round_top_gris" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:id="@id/todo" android:layout_width="match_parent" android:layout_height="80.0dp">
+            <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Favoritos" android:layout_centerVertical="true" android:layout_marginStart="20.0dp" />
+            <ImageButton android:id="@id/exit" android:background="@drawable/gris_semi_redondo_oscuro" android:focusable="true" android:clickable="true" android:layout_width="40.0dp" android:layout_height="40.0dp" android:foreground="?selectableItemBackground" android:layout_centerVertical="true" android:layout_marginStart="10.0dp" android:layout_marginEnd="15.0dp" android:layout_alignParentEnd="true" app:srcCompat="@drawable/ic_close" />
+        </RelativeLayout>
+        <RelativeLayout android:background="@color/black_window" android:paddingTop="15.0dp" android:paddingBottom="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/todo" android:paddingStart="10.0dp" android:paddingEnd="10.0dp">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView" android:scrollbars="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:scrollingCache="true" />
+            <ProgressBar android:id="@id/progressCarga" android:layout_width="wrap_content" android:layout_height="wrap_content" android:indeterminate="true" android:indeterminateDrawable="@drawable/progress_custom" android:layout_centerInParent="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

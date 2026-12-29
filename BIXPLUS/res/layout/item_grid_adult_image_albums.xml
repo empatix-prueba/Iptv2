@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/lyt_parent" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:layout_alignParentBottom="true" android:layout_marginStart="8.0dp" android:layout_marginEnd="5.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/card_view_home" android:background="@drawable/bg_continue_watching_poster_frame" android:padding="1.0dp" android:duplicateParentState="true" android:layout_width="match_parent" android:layout_height="150.0dp" android:foreground="?android:selectableItemBackground" android:clipToOutline="true">
+        <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="match_parent" app:cardBackgroundColor="#171a20" app:cardCornerRadius="15.0dp" app:cardElevation="0.0dp" app:cardPreventCornerOverlap="false" app:cardUseCompatPadding="false">
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                <ImageView android:id="@id/image" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+                <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="@color/white" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/totalView" android:background="@drawable/bg_adult_metric_badge" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="6,2M" android:maxLines="1" android:drawablePadding="5.0dp" android:drawableStart="@drawable/twotone_remove_red_eye_24" android:paddingStart="8.0dp" android:paddingEnd="8.0dp" android:layout_marginStart="12.0dp" />
+                <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="@color/white" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/runtime" android:background="@drawable/bg_adult_metric_badge" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="6,2M" android:maxLines="1" android:drawablePadding="5.0dp" android:drawableStart="@drawable/outline_avg_time_24" android:paddingStart="8.0dp" android:paddingEnd="8.0dp" android:layout_marginEnd="12.0dp" android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+        </androidx.cardview.widget.CardView>
+    </FrameLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="5.0dp" android:layout_below="@id/card_view_home">
+        <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#d6d6d6" android:ellipsize="end" android:id="@id/name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="5.0dp" android:text="test" android:maxLines="3" android:letterSpacing="0.04" />
+    </LinearLayout>
+</RelativeLayout>

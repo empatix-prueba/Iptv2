@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <corners android:radius="22.0dp" />
+                    <gradient android:startColor="#f2ff9345" android:endColor="#e6e04a00" android:angle="0.0" />
+                    <stroke android:width="1.0dp" android:color="#ccffc69b" />
+                </shape>
+            </item>
+            <item android:drawable="@drawable/bg_reflection_button_accent" android:left="4.0dp" android:top="2.0dp" android:right="4.0dp" android:bottom="22.0dp" />
+        </layer-list>
+    </item>
+    <item>
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <corners android:radius="22.0dp" />
+                    <gradient android:startColor="#f2ff8240" android:endColor="#e6c94800" android:angle="0.0" />
+                    <stroke android:width="1.0dp" android:color="#b8ffc28f" />
+                </shape>
+            </item>
+            <item android:drawable="@drawable/bg_reflection_button_accent" android:left="4.0dp" android:top="2.0dp" android:right="4.0dp" android:bottom="22.0dp" />
+        </layer-list>
+    </item>
+</selector>

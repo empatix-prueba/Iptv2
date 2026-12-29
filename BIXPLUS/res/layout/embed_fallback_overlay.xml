@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/embed_fallback_overlay" android:focusable="false" android:visibility="gone" android:clickable="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center|top" android:orientation="horizontal" android:id="@id/embed_fallback_countdown" android:background="@drawable/bg_embed_fallback_countdown" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dp" android:paddingStart="14.0dp" android:paddingEnd="14.0dp" android:elevation="14.0dp">
+        <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#f0ffffff" android:id="@id/embed_fallback_countdown_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/embed_fallback_countdown_title" />
+        <View android:background="#33ffffff" android:layout_width="1.0dp" android:layout_height="18.0dp" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+        <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@color/colorPrimary" android:id="@id/embed_fallback_countdown_seconds" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="end|top" android:orientation="horizontal" android:id="@id/embed_fallback_change_server" android:background="@drawable/bg_embed_fallback_chip" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:contentDescription="@string/embed_fallback_change_server" android:paddingStart="14.0dp" android:paddingEnd="16.0dp" android:layout_marginEnd="12.0dp" android:elevation="16.0dp">
+        <ImageView android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/ic_settings_white" android:contentDescription="@null" app:tint="@color/white" />
+        <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/embed_fallback_change_server" android:textAllCaps="false" android:layout_marginStart="8.0dp" />
+    </LinearLayout>
+</FrameLayout>

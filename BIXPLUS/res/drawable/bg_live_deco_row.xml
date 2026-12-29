@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple android:color="@color/live_deco_pressed"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@android:id/mask">
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/live_deco_row_radius" />
+            <solid android:color="@android:color/white" />
+        </shape>
+    </item>
+    <item>
+        <selector>
+            <item android:state_activated="true">
+                <layer-list>
+                    <item>
+                        <shape android:shape="rectangle">
+                            <corners android:radius="@dimen/live_deco_row_radius" />
+                            <solid android:color="@color/live_deco_selected" />
+                        </shape>
+                    </item>
+                    <item android:gravity="start|center" android:height="24.0dp" android:width="3.0dp" android:start="3.0dp">
+                        <shape android:shape="rectangle">
+                            <corners android:radius="2.0dp" />
+                            <solid android:color="@color/live_deco_accent" />
+                        </shape>
+                    </item>
+                </layer-list>
+            </item>
+            <item android:drawable="@android:color/transparent" />
+        </selector>
+    </item>
+</ripple>

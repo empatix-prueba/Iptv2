@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="live_deco_event_team_name">15.0sp</dimen>
+    <dimen name="live_deco_event_time_gap">12.0dp</dimen>
+    <dimen name="live_deco_event_time_min_width">68.0dp</dimen>
+    <dimen name="live_deco_mini_video_width">168.0dp</dimen>
+</resources>

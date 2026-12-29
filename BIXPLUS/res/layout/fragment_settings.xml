@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/black_window" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:background="@drawable/fondo_combinado" android:layout_width="match_parent" android:layout_height="550.0dp" />
+    <androidx.core.widget.NestedScrollView android:paddingBottom="24.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:paddingTop="44.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="16.0dp" android:paddingEnd="16.0dp">
+            <RelativeLayout android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="32.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/settings_screen_title" android:layout_centerVertical="true" android:layout_alignParentStart="true" />
+                <ImageButton android:id="@id/buscar" android:background="?selectableItemBackgroundBorderless" android:layout_width="46.0dp" android:layout_height="46.0dp" android:layout_centerVertical="true" android:contentDescription="Buscar" android:layout_alignParentEnd="true" app:srcCompat="@drawable/ic_search_white" app:tint="@color/white" />
+            </RelativeLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/bg_settings_card" android:padding="18.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp">
+                <FrameLayout android:background="@drawable/bg_settings_brand_badge" android:layout_width="56.0dp" android:layout_height="56.0dp">
+                    <ImageView android:layout_gravity="center" android:layout_width="38.0dp" android:layout_height="38.0dp" android:src="@mipmap/ic_launcher" android:contentDescription="@string/app_name" />
+                </FrameLayout>
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="16.0dp">
+                    <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/app_name" />
+                    <TextView android:textSize="13.0sp" android:textColor="#afc0d8" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/settings_brand_subtitle" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:paddingTop="14.0dp" android:paddingBottom="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp">
+                <LinearLayout android:id="@id/quick_updates" style="@style/SettingsQuickItem">
+                    <ImageView android:src="@drawable/ic_update_outline" android:backgroundTint="#00c16a" app:tint="@color/white" style="@style/SettingsQuickIcon" />
+                    <TextView android:text="@string/settings_quick_updates" style="@style/SettingsQuickLabel" />
+                </LinearLayout>
+                <LinearLayout android:id="@id/quick_favorites" style="@style/SettingsQuickItem">
+                    <ImageView android:src="@drawable/favorite_2_new_icon" android:backgroundTint="#ec407a" app:tint="@color/white" style="@style/SettingsQuickIcon" />
+                    <TextView android:text="@string/settings_quick_favorites" style="@style/SettingsQuickLabel" />
+                </LinearLayout>
+                <LinearLayout android:id="@id/quick_history" style="@style/SettingsQuickItem">
+                    <ImageView android:src="@drawable/ic_baseline_history_24" android:backgroundTint="#42a5f5" app:tint="@color/white" style="@style/SettingsQuickIcon" />
+                    <TextView android:text="@string/settings_quick_history" style="@style/SettingsQuickLabel" />
+                </LinearLayout>
+                <LinearLayout android:id="@id/quick_adult_mode" style="@style/SettingsQuickItem">
+                    <ImageView android:src="@drawable/twotone_remove_red_eye_24" android:backgroundTint="#7e57c2" app:tint="@color/white" style="@style/SettingsQuickIcon" />
+                    <TextView android:text="@string/settings_quick_adult" style="@style/SettingsQuickLabel" />
+                </LinearLayout>
+            </LinearLayout>
+            <TextView android:text="@string/settings_group_preferences" style="@style/SettingsGroupHeader" />
+            <LinearLayout android:orientation="vertical" android:background="@drawable/bg_glass_metric" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:id="@id/row_show_adult_mode" style="@style/SettingsRow.NoRipple">
+                    <ImageView android:src="@drawable/twotone_remove_red_eye_24" android:backgroundTint="#7e57c2" app:tint="@color/white" style="@style/SettingsTile" />
+                    <LinearLayout style="@style/SettingsRowText">
+                        <TextView android:text="@string/settings_show_adult_mode" style="@style/SettingsRowTitle" />
+                        <TextView android:text="@string/settings_show_adult_mode_sub" style="@style/SettingsRowSubtitle" />
+                    </LinearLayout>
+                    <androidx.appcompat.widget.SwitchCompat android:id="@id/switch_show_adult_mode" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <View android:id="@id/divider_show_adult_mode" style="@style/SettingsDivider" />
+                <LinearLayout style="@style/SettingsRow.NoRipple">
+                    <ImageView android:src="@drawable/ic_baseline_video_library_24" android:backgroundTint="#42a5f5" app:tint="@color/white" style="@style/SettingsTile" />
+                    <LinearLayout style="@style/SettingsRowText">
+                        <TextView android:text="@string/settings_series_optimized_view" style="@style/SettingsRowTitle" />
+                        <TextView android:text="@string/settings_series_optimized_view_sub" style="@style/SettingsRowSubtitle" />
+                    </LinearLayout>
+                    <androidx.appcompat.widget.SwitchCompat android:id="@id/switch_series_optimized_view" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:id="@id/settings_plugins" android:background="@drawable/bg_settings_card" android:layout_marginTop="12.0dp" style="@style/SettingsRow">
+                <ImageView android:src="@drawable/ic_plugin_24" android:contentDescription="@null" android:backgroundTint="#b9933d" app:tint="@color/white" style="@style/SettingsTile" />
+                <LinearLayout style="@style/SettingsRowText">
+                    <TextView android:text="@string/plugins_title" style="@style/SettingsRowTitle" />
+                    <TextView android:text="@string/plugins_summary" style="@style/SettingsRowSubtitle" />
+                </LinearLayout>
+                <ImageView android:src="@drawable/ic_next_big" android:contentDescription="@null" app:tint="#7c8ca6" style="@style/SettingsChevron" />
+            </LinearLayout>
+            <TextView android:text="@string/settings_group_account" style="@style/SettingsGroupHeader" />
+            <LinearLayout android:orientation="vertical" android:background="@drawable/bg_glass_metric" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:id="@id/tv" style="@style/SettingsRow">
+                    <ImageView android:src="@drawable/live_tv_new_icon" android:backgroundTint="#42a5f5" app:tint="@color/white" style="@style/SettingsTile" />
+                    <LinearLayout style="@style/SettingsRowText">
+                        <TextView android:text="@string/settings_link_tv" style="@style/SettingsRowTitle" />
+                        <TextView android:text="@string/settings_link_tv_sub" style="@style/SettingsRowSubtitle" />
+                    </LinearLayout>
+                    <ImageView android:src="@drawable/ic_next_big" app:tint="#7c8ca6" style="@style/SettingsChevron" />
+                </LinearLayout>
+                <View android:id="@id/referrals_divider" style="@style/SettingsDivider" />
+                <LinearLayout android:id="@id/referrals_card" style="@style/SettingsRow">
+                    <ImageView android:src="@drawable/outline_groups_3_24" android:backgroundTint="#ffa726" app:tint="@color/white" style="@style/SettingsTile" />
+                    <LinearLayout style="@style/SettingsRowText">
+                        <TextView android:text="@string/settings_referrals" style="@style/SettingsRowTitle" />
+                        <TextView android:id="@id/referrals_subtitle" android:text="Tu codigo se crea automaticamente" style="@style/SettingsRowSubtitle" />
+                    </LinearLayout>
+                    <ImageView android:src="@drawable/ic_next_big" app:tint="#7c8ca6" style="@style/SettingsChevron" />
+                </LinearLayout>
+                <View android:id="@id/creators_divider" style="@style/SettingsDivider" />
+                <LinearLayout android:id="@id/creators_card" style="@style/SettingsRow">
+                    <ImageView android:src="@drawable/twotone_person_outline_24" android:backgroundTint="#7e57c2" app:tint="@color/white" style="@style/SettingsTile" />
+                    <LinearLayout style="@style/SettingsRowText">
+                        <TextView android:text="@string/settings_creators" style="@style/SettingsRowTitle" />
+                        <TextView android:id="@id/creators_subtitle" android:text="Sube videos, valida cuenta y revisa pagos" style="@style/SettingsRowSubtitle" />
+                    </LinearLayout>
+                    <ImageView android:src="@drawable/ic_next_big" app:tint="#7c8ca6" style="@style/SettingsChevron" />
+                </LinearLayout>
+            </LinearLayout>
+            <TextView android:text="@string/settings_group_support" style="@style/SettingsGroupHeader" />
+            <LinearLayout android:orientation="vertical" android:background="@drawable/bg_glass_metric" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:id="@id/telegram_row" style="@style/SettingsRow">
+                    <ImageView android:src="@drawable/ic_telegrama" android:backgroundTint="#29a9eb" app:tint="@color/white" style="@style/SettingsTile" />
+                    <LinearLayout style="@style/SettingsRowText">
+                        <TextView android:text="@string/settings_telegram" style="@style/SettingsRowTitle" />
+                        <TextView android:text="@string/settings_telegram_sub" style="@style/SettingsRowSubtitle" />
+                    </LinearLayout>
+                    <ImageView android:src="@drawable/ic_next_big" app:tint="#7c8ca6" style="@style/SettingsChevron" />
+                </LinearLayout>
+                <View style="@style/SettingsDivider" />
+                <LinearLayout android:id="@id/share_layout" style="@style/SettingsRow">
+                    <ImageView android:src="@drawable/ic_share_white" android:backgroundTint="#66bb6a" app:tint="@color/white" style="@style/SettingsTile" />
+                    <LinearLayout style="@style/SettingsRowText">
+                        <TextView android:text="@string/settings_share" style="@style/SettingsRowTitle" />
+                        <TextView android:text="@string/settings_share_sub" style="@style/SettingsRowSubtitle" />
+                    </LinearLayout>
+                    <ImageView android:src="@drawable/ic_next_big" app:tint="#7c8ca6" style="@style/SettingsChevron" />
+                </LinearLayout>
+                <View style="@style/SettingsDivider" />
+                <LinearLayout android:id="@id/terms" android:visibility="gone" style="@style/SettingsRow">
+                    <ImageView android:src="@drawable/baseline_library_books_24" android:backgroundTint="#8d6e63" app:tint="@color/white" style="@style/SettingsTile" />
+                    <LinearLayout style="@style/SettingsRowText">
+                        <TextView android:text="@string/settings_terms" style="@style/SettingsRowTitle" />
+                        <TextView android:text="@string/settings_terms_sub" style="@style/SettingsRowSubtitle" />
+                    </LinearLayout>
+                    <ImageView android:src="@drawable/ic_next_big" app:tint="#7c8ca6" style="@style/SettingsChevron" />
+                </LinearLayout>
+                <View style="@style/SettingsDivider" />
+                <LinearLayout android:id="@id/clear_cache_row" style="@style/SettingsRow">
+                    <ImageView android:src="@drawable/ic_twotone_delete_sweep_24" android:backgroundTint="#ef5350" app:tint="@color/white" style="@style/SettingsTile" />
+                    <LinearLayout style="@style/SettingsRowText">
+                        <TextView android:text="@string/settings_clear_cache" style="@style/SettingsRowTitle" />
+                        <TextView android:id="@id/clear_cache_subtitle" android:text="@string/settings_clear_cache_calculating" style="@style/SettingsRowSubtitle" />
+                    </LinearLayout>
+                    <ImageView android:src="@drawable/ic_next_big" app:tint="#7c8ca6" style="@style/SettingsChevron" />
+                </LinearLayout>
+            </LinearLayout>
+            <TextView android:text="@string/settings_group_about" style="@style/SettingsGroupHeader" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/bg_glass_metric" android:padding="18.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:src="@drawable/ic_info_blue" android:backgroundTint="#5c6bc0" app:tint="@color/white" style="@style/SettingsTile" />
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="16.0dp">
+                    <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/version_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/settings_version" />
+                    <TextView android:textSize="12.0sp" android:textColor="#7c8ca6" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/settings_copyright" />
+                </LinearLayout>
+            </LinearLayout>
+            <androidx.cardview.widget.CardView android:id="@id/conectado_on" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <androidx.cardview.widget.CardView android:id="@id/cerraSesion" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</FrameLayout>

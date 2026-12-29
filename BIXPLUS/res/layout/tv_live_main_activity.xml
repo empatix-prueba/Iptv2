@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/content_root" android:background="@color/black_window" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/fondo" android:layout_width="match_parent" android:layout_height="270.0dp" android:src="@drawable/fondo_combinado" android:scaleType="centerCrop" android:layout_alignParentTop="true" android:contentDescription="@null" />
+    <LinearLayout android:orientation="vertical" android:id="@id/fullScreenBar" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/content_banner">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/content" android:paddingTop="@dimen/live_section_header_pad_top" android:paddingBottom="@dimen/live_section_header_pad_bottom" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/live_tv_mobile_horizontal_gutter" android:paddingEnd="@dimen/live_tv_mobile_horizontal_gutter">
+            <ImageView android:id="@id/close" android:background="@drawable/bg_header_icon_button" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_arrow_back_white" android:scaleType="centerInside" android:contentDescription="@string/player_back" />
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="14.0dp">
+                <TextView android:textSize="@dimen/live_section_title" android:textStyle="bold" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/live_tv_mobile_header_title" />
+                <TextView android:textSize="12.0sp" android:textColor="#b5b0b6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/live_tv_mobile_header_subtitle" style="@style/LiveSectionSubtitle" />
+            </LinearLayout>
+        </LinearLayout>
+        <com.google.android.material.tabs.TabLayout android:id="@id/tab_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/live_tv_mobile_horizontal_gutter" android:layout_marginEnd="@dimen/live_tv_mobile_horizontal_gutter" style="@style/LiveSectionTabs" />
+        <androidx.viewpager2.widget.ViewPager2 android:id="@id/view_pager" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never" />
+    </LinearLayout>
+    <RelativeLayout android:gravity="center" android:id="@id/content_banner" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ad_banner_content_spacing" android:layout_alignParentBottom="true" />
+</RelativeLayout>

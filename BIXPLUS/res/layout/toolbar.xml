@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:id="@id/search_bar" android:fitsSystemWindows="true" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_middle" android:layout_marginTop="@dimen/spacing_large" android:layout_marginRight="@dimen/spacing_middle" android:layout_marginBottom="@dimen/spacing_middle" app:cardBackgroundColor="@android:color/white" app:cardCornerRadius="3.0dp" app:cardElevation="3.0dp" app:cardUseCompatPadding="false" app:layout_collapseMode="pin"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:orientation="horizontal" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageButton android:id="@id/bt_menu" android:background="?selectableItemBackgroundBorderless" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" app:srcCompat="@drawable/ic_menu_grey" />
+        <TextView android:textSize="18.0sp" android:textColor="@color/black" android:id="@id/page_title_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Home" android:layout_centerVertical="true" android:layout_marginStart="8.0dp" android:layout_toEndOf="@id/bt_menu" />
+        <ImageButton android:id="@id/search_iv" android:background="?selectableItemBackgroundBorderless" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" android:layout_alignParentEnd="true" app:srcCompat="@drawable/ic_search_grey" />
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,1754 @@
+.class public Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;
+.super Lorg/bouncycastle/jcajce/provider/asymmetric/util/BaseCipherSpi;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher$ECIES;,
+        Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher$ECIESwithAESCBC;,
+        Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher$ECIESwithCipher;,
+        Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher$ECIESwithDESedeCBC;,
+        Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher$ECIESwithSHA256;,
+        Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher$ECIESwithSHA256andAESCBC;,
+        Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher$ECIESwithSHA256andDESedeCBC;,
+        Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher$ECIESwithSHA384;,
+        Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher$ECIESwithSHA384andAESCBC;,
+        Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher$ECIESwithSHA384andDESedeCBC;,
+        Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher$ECIESwithSHA512;,
+        Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher$ECIESwithSHA512andAESCBC;,
+        Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher$ECIESwithSHA512andDESedeCBC;
+    }
+.end annotation
+
+
+# instance fields
+.field private buffer:Ljava/io/ByteArrayOutputStream;
+
+.field private dhaesMode:Z
+
+.field private engine:Loj2;
+
+.field private engineParam:Ljava/security/AlgorithmParameters;
+
+.field private engineSpec:Lqj2;
+
+.field private final helper:Lft2;
+
+.field private ivLength:I
+
+.field private key:Laj;
+
+.field private otherKeyParameter:Laj;
+
+.field private random:Ljava/security/SecureRandom;
+
+.field private state:I
+
+
+# direct methods
+.method public constructor <init>(Loj2;)V
+    .locals 2
+
+    .line 1
+    invoke-direct {p0}, Lorg/bouncycastle/jcajce/provider/asymmetric/util/BaseCipherSpi;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    new-instance v0, Lbt;
+
+    .line 5
+    .line 6
+    const/4 v1, 0x0
+
+    .line 7
+    invoke-direct {v0, v1}, Lbt;-><init>(I)V
+
+    .line 8
+    .line 9
+    .line 10
+    iput-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->helper:Lft2;
+
+    .line 11
+    .line 12
+    const/4 v0, -0x1
+
+    .line 13
+    iput v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->state:I
+
+    .line 14
+    .line 15
+    new-instance v0, Ljava/io/ByteArrayOutputStream;
+
+    .line 16
+    .line 17
+    invoke-direct {v0}, Ljava/io/ByteArrayOutputStream;-><init>()V
+
+    .line 18
+    .line 19
+    .line 20
+    iput-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->buffer:Ljava/io/ByteArrayOutputStream;
+
+    .line 21
+    .line 22
+    const/4 v0, 0x0
+
+    .line 23
+    iput-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->engineParam:Ljava/security/AlgorithmParameters;
+
+    .line 24
+    .line 25
+    iput-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->engineSpec:Lqj2;
+
+    .line 26
+    .line 27
+    iput-boolean v1, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->dhaesMode:Z
+
+    .line 28
+    .line 29
+    iput-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->otherKeyParameter:Laj;
+
+    .line 30
+    .line 31
+    iput-object p1, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->engine:Loj2;
+
+    .line 32
+    .line 33
+    iput v1, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->ivLength:I
+
+    .line 34
+    .line 35
+    return-void
+.end method
+
+.method public constructor <init>(Loj2;I)V
+    .locals 2
+
+    .line 36
+    invoke-direct {p0}, Lorg/bouncycastle/jcajce/provider/asymmetric/util/BaseCipherSpi;-><init>()V
+
+    new-instance v0, Lbt;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1}, Lbt;-><init>(I)V
+
+    iput-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->helper:Lft2;
+
+    const/4 v0, -0x1
+
+    iput v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->state:I
+
+    new-instance v0, Ljava/io/ByteArrayOutputStream;
+
+    invoke-direct {v0}, Ljava/io/ByteArrayOutputStream;-><init>()V
+
+    iput-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->buffer:Ljava/io/ByteArrayOutputStream;
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->engineParam:Ljava/security/AlgorithmParameters;
+
+    iput-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->engineSpec:Lqj2;
+
+    iput-boolean v1, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->dhaesMode:Z
+
+    iput-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->otherKeyParameter:Laj;
+
+    iput-object p1, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->engine:Loj2;
+
+    iput p2, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->ivLength:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public engineDoFinal([BII[BI)I
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljavax/crypto/ShortBufferException;,
+            Ljavax/crypto/IllegalBlockSizeException;,
+            Ljavax/crypto/BadPaddingException;
+        }
+    .end annotation
+
+    .line 247
+    invoke-virtual {p0, p1, p2, p3}, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->engineDoFinal([BII)[B
+
+    move-result-object p0
+
+    const/4 p1, 0x0
+
+    array-length p2, p0
+
+    invoke-static {p0, p1, p4, p5, p2}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    array-length p0, p0
+
+    return p0
+.end method
+
+.method public engineDoFinal([BII)[B
+    .locals 7
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljavax/crypto/IllegalBlockSizeException;,
+            Ljavax/crypto/BadPaddingException;
+        }
+    .end annotation
+
+    .line 1
+    if-eqz p3, :cond_0
+
+    .line 2
+    .line 3
+    iget-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->buffer:Ljava/io/ByteArrayOutputStream;
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1, p2, p3}, Ljava/io/ByteArrayOutputStream;->write([BII)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_0
+    iget-object p1, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->buffer:Ljava/io/ByteArrayOutputStream;
+
+    .line 9
+    .line 10
+    invoke-virtual {p1}, Ljava/io/ByteArrayOutputStream;->toByteArray()[B
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p1
+
+    .line 14
+    iget-object p2, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->buffer:Ljava/io/ByteArrayOutputStream;
+
+    .line 15
+    .line 16
+    invoke-virtual {p2}, Ljava/io/ByteArrayOutputStream;->reset()V
+
+    .line 17
+    .line 18
+    .line 19
+    new-instance p2, Lrj2;
+
+    .line 20
+    .line 21
+    iget-object p3, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->engineSpec:Lqj2;
+
+    .line 22
+    .line 23
+    iget-object p3, p3, Lqj2;->a:[B
+
+    .line 24
+    .line 25
+    invoke-static {p3}, Lur2;->p([B)[B
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object p3
+
+    .line 29
+    iget-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->engineSpec:Lqj2;
+
+    .line 30
+    .line 31
+    iget-object v0, v0, Lqj2;->b:[B
+
+    .line 32
+    .line 33
+    invoke-static {v0}, Lur2;->p([B)[B
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object v0
+
+    .line 37
+    iget-object v1, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->engineSpec:Lqj2;
+
+    .line 38
+    .line 39
+    iget v2, v1, Lqj2;->c:I
+
+    .line 40
+    .line 41
+    iget v1, v1, Lqj2;->d:I
+
+    .line 42
+    .line 43
+    invoke-direct {p2, v2, v1, p3, v0}, Lrj2;-><init>(II[B[B)V
+
+    .line 44
+    .line 45
+    .line 46
+    iget-object p3, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->engineSpec:Lqj2;
+
+    .line 47
+    .line 48
+    iget-object p3, p3, Lqj2;->e:[B
+
+    .line 49
+    .line 50
+    invoke-static {p3}, Lur2;->p([B)[B
+
+    .line 51
+    .line 52
+    .line 53
+    move-result-object p3
+
+    .line 54
+    if-eqz p3, :cond_1
+
+    .line 55
+    .line 56
+    new-instance v0, Loa4;
+
+    .line 57
+    .line 58
+    invoke-direct {v0, p2, p3}, Loa4;-><init>(Lac0;[B)V
+
+    .line 59
+    .line 60
+    .line 61
+    move-object p2, v0
+
+    .line 62
+    :cond_1
+    iget-object p3, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->key:Laj;
+
+    .line 63
+    .line 64
+    move-object v0, p3
+
+    .line 65
+    check-cast v0, Lrj1;
+
+    .line 66
+    .line 67
+    iget-object v0, v0, Lrj1;->b:Lhj1;
+
+    .line 68
+    .line 69
+    iget-object v1, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->otherKeyParameter:Laj;
+
+    .line 70
+    .line 71
+    iget v2, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->state:I
+
+    .line 72
+    .line 73
+    const/4 v3, 0x3
+
+    .line 74
+    const/4 v4, 0x1
+
+    .line 75
+    const/4 v5, 0x0
+
+    .line 76
+    if-eqz v1, :cond_4
+
+    .line 77
+    .line 78
+    if-eq v2, v4, :cond_3
+
+    .line 79
+    .line 80
+    if-ne v2, v3, :cond_2
+
+    .line 81
+    .line 82
+    goto :goto_0
+
+    .line 83
+    :cond_2
+    :try_start_0
+    iget-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->engine:Loj2;
+
+    .line 84
+    .line 85
+    invoke-virtual {v0, v5, p3, v1, p2}, Loj2;->d(ZLac0;Lac0;Lac0;)V
+
+    .line 86
+    .line 87
+    .line 88
+    goto :goto_1
+
+    .line 89
+    :cond_3
+    :goto_0
+    iget-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->engine:Loj2;
+
+    .line 90
+    .line 91
+    invoke-virtual {v0, v4, v1, p3, p2}, Loj2;->d(ZLac0;Lac0;Lac0;)V
+
+    .line 92
+    .line 93
+    .line 94
+    :goto_1
+    iget-object p0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->engine:Loj2;
+
+    .line 95
+    .line 96
+    array-length p2, p1
+
+    .line 97
+    invoke-virtual {p0, p2, p1}, Loj2;->e(I[B)[B
+
+    .line 98
+    .line 99
+    .line 100
+    move-result-object p0
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 101
+    return-object p0
+
+    .line 102
+    :catch_0
+    move-exception p0
+
+    .line 103
+    new-instance p1, Lorg/bouncycastle/jcajce/provider/util/BadBlockException;
+
+    .line 104
+    .line 105
+    invoke-direct {p1, p0}, Lorg/bouncycastle/jcajce/provider/util/BadBlockException;-><init>(Ljava/lang/Exception;)V
+
+    .line 106
+    .line 107
+    .line 108
+    throw p1
+
+    .line 109
+    :cond_4
+    const/16 v1, 0x16
+
+    .line 110
+    .line 111
+    const/4 v6, 0x0
+
+    .line 112
+    if-eq v2, v4, :cond_8
+
+    .line 113
+    .line 114
+    if-ne v2, v3, :cond_5
+
+    .line 115
+    .line 116
+    goto :goto_3
+
+    .line 117
+    :cond_5
+    const/4 v3, 0x2
+
+    .line 118
+    if-eq v2, v3, :cond_7
+
+    .line 119
+    .line 120
+    const/4 v3, 0x4
+
+    .line 121
+    if-ne v2, v3, :cond_6
+
+    .line 122
+    .line 123
+    goto :goto_2
+
+    .line 124
+    :cond_6
+    const-string p0, "cipher not initialised"
+
+    .line 125
+    .line 126
+    invoke-static {p0}, Lrk;->n(Ljava/lang/String;)V
+
+    .line 127
+    .line 128
+    .line 129
+    return-object v6
+
+    .line 130
+    :cond_7
+    :goto_2
+    :try_start_1
+    iget-object v2, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->engine:Loj2;
+
+    .line 131
+    .line 132
+    new-instance v3, Lvq6;
+
+    .line 133
+    .line 134
+    invoke-direct {v3, v1, v5}, Lvq6;-><init>(IZ)V
+
+    .line 135
+    .line 136
+    .line 137
+    iput-object v0, v3, Lvq6;->b:Ljava/lang/Object;
+
+    .line 138
+    .line 139
+    iput-boolean v5, v2, Loj2;->e:Z
+
+    .line 140
+    .line 141
+    iput-object p3, v2, Loj2;->f:Lac0;
+
+    .line 142
+    .line 143
+    iput-object v3, v2, Loj2;->k:Lmy2;
+
+    .line 144
+    .line 145
+    invoke-virtual {v2, p2}, Loj2;->c(Lac0;)V
+
+    .line 146
+    .line 147
+    .line 148
+    iget-object p0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->engine:Loj2;
+
+    .line 149
+    .line 150
+    array-length p2, p1
+
+    .line 151
+    invoke-virtual {p0, p2, p1}, Loj2;->e(I[B)[B
+
+    .line 152
+    .line 153
+    .line 154
+    move-result-object p0
+    :try_end_1
+    .catch Lorg/bouncycastle/crypto/InvalidCipherTextException; {:try_start_1 .. :try_end_1} :catch_1
+
+    .line 155
+    return-object p0
+
+    .line 156
+    :catch_1
+    move-exception p0
+
+    .line 157
+    new-instance p1, Lorg/bouncycastle/jcajce/provider/util/BadBlockException;
+
+    .line 158
+    .line 159
+    invoke-direct {p1, p0}, Lorg/bouncycastle/jcajce/provider/util/BadBlockException;-><init>(Ljava/lang/Exception;)V
+
+    .line 160
+    .line 161
+    .line 162
+    throw p1
+
+    .line 163
+    :cond_8
+    :goto_3
+    new-instance p3, Lqj1;
+
+    .line 164
+    .line 165
+    invoke-direct {p3}, Ljava/lang/Object;-><init>()V
+
+    .line 166
+    .line 167
+    .line 168
+    iget-object v2, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->random:Ljava/security/SecureRandom;
+
+    .line 169
+    .line 170
+    iget-object v3, v0, Lhj1;->d:Ljava/math/BigInteger;
+
+    .line 171
+    .line 172
+    invoke-virtual {v3}, Ljava/math/BigInteger;->bitLength()I
+
+    .line 173
+    .line 174
+    .line 175
+    if-nez v2, :cond_9
+
+    .line 176
+    .line 177
+    invoke-static {}, Lot0;->b()Ljava/security/SecureRandom;
+
+    .line 178
+    .line 179
+    .line 180
+    move-result-object v2
+
+    .line 181
+    goto :goto_4
+
+    .line 182
+    :cond_9
+    sget-object v3, Lot0;->a:Lnt0;
+
+    .line 183
+    .line 184
+    :goto_4
+    iput-object v2, p3, Lqj1;->b:Ljava/security/SecureRandom;
+
+    .line 185
+    .line 186
+    iput-object v0, p3, Lqj1;->a:Lhj1;
+
+    .line 187
+    .line 188
+    iget-object v0, v0, Lhj1;->a:Lcj1;
+
+    .line 189
+    .line 190
+    invoke-static {v0}, Lb30;->n(Lcj1;)I
+
+    .line 191
+    .line 192
+    .line 193
+    sget-object v0, Lot0;->c:Ljava/util/concurrent/atomic/AtomicReference;
+
+    .line 194
+    .line 195
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
+
+    .line 196
+    .line 197
+    .line 198
+    move-result-object v0
+
+    .line 199
+    check-cast v0, Lmt0;
+
+    .line 200
+    .line 201
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 202
+    .line 203
+    .line 204
+    iget-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->engineSpec:Lqj2;
+
+    .line 205
+    .line 206
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 207
+    .line 208
+    .line 209
+    new-instance v0, Lxb7;
+
+    .line 210
+    .line 211
+    new-instance v2, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher$1;
+
+    .line 212
+    .line 213
+    invoke-direct {v2, p0, v5}, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher$1;-><init>(Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;Z)V
+
+    .line 214
+    .line 215
+    .line 216
+    invoke-direct {v0, p3, v2, v5, v1}, Lxb7;-><init>(Ljava/lang/Object;Ljava/lang/Object;ZI)V
+
+    .line 217
+    .line 218
+    .line 219
+    :try_start_2
+    iget-object p3, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->engine:Loj2;
+
+    .line 220
+    .line 221
+    iget-object v1, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->key:Laj;
+
+    .line 222
+    .line 223
+    iput-boolean v4, p3, Loj2;->e:Z
+
+    .line 224
+    .line 225
+    iput-object v1, p3, Loj2;->g:Lac0;
+
+    .line 226
+    .line 227
+    iput-object v0, p3, Loj2;->j:Lxb7;
+
+    .line 228
+    .line 229
+    invoke-virtual {p3, p2}, Loj2;->c(Lac0;)V
+
+    .line 230
+    .line 231
+    .line 232
+    iget-object p0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->engine:Loj2;
+
+    .line 233
+    .line 234
+    array-length p2, p1
+
+    .line 235
+    invoke-virtual {p0, p2, p1}, Loj2;->e(I[B)[B
+
+    .line 236
+    .line 237
+    .line 238
+    move-result-object p0
+    :try_end_2
+    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_2
+
+    .line 239
+    return-object p0
+
+    .line 240
+    :catch_2
+    move-exception p0
+
+    .line 241
+    new-instance p1, Lorg/bouncycastle/jcajce/provider/util/BadBlockException;
+
+    .line 242
+    .line 243
+    invoke-direct {p1, p0}, Lorg/bouncycastle/jcajce/provider/util/BadBlockException;-><init>(Ljava/lang/Exception;)V
+
+    .line 244
+    .line 245
+    .line 246
+    throw p1
+.end method
+
+.method public engineGetBlockSize()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->engine:Loj2;
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Loj2;->d:Lv24;
+
+    .line 4
+    .line 5
+    if-nez p0, :cond_0
+
+    .line 6
+    .line 7
+    const/4 p0, 0x0
+
+    .line 8
+    return p0
+
+    .line 9
+    :cond_0
+    iget-object p0, p0, Lv24;->d:Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    check-cast p0, Lg00;
+
+    .line 12
+    .line 13
+    invoke-interface {p0}, Lg00;->h()I
+
+    .line 14
+    .line 15
+    .line 16
+    move-result p0
+
+    .line 17
+    return p0
+.end method
+
+.method public engineGetIV()[B
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->engineSpec:Lqj2;
+
+    .line 2
+    .line 3
+    if-eqz p0, :cond_0
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Lqj2;->e:[B
+
+    .line 6
+    .line 7
+    invoke-static {p0}, Lur2;->p([B)[B
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p0
+
+    .line 11
+    return-object p0
+
+    .line 12
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 13
+    return-object p0
+.end method
+
+.method public engineGetKeySize(Ljava/security/Key;)I
+    .locals 0
+
+    .line 1
+    instance-of p0, p1, Loj1;
+
+    .line 2
+    .line 3
+    if-eqz p0, :cond_0
+
+    .line 4
+    .line 5
+    check-cast p1, Loj1;
+
+    .line 6
+    .line 7
+    invoke-interface {p1}, Loj1;->getParameters()Lyj1;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p0
+
+    .line 11
+    iget-object p0, p0, Lyj1;->a:Lcj1;
+
+    .line 12
+    .line 13
+    invoke-virtual {p0}, Lcj1;->l()I
+
+    .line 14
+    .line 15
+    .line 16
+    move-result p0
+
+    .line 17
+    return p0
+
+    .line 18
+    :cond_0
+    const-string p0, "not an EC key"
+
+    .line 19
+    .line 20
+    invoke-static {p0}, Lrk;->i(Ljava/lang/String;)V
+
+    .line 21
+    .line 22
+    .line 23
+    const/4 p0, 0x0
+
+    .line 24
+    return p0
+.end method
+
+.method public engineGetOutputSize(I)I
+    .locals 10
+
+    .line 1
+    iget-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->key:Laj;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    const-string v2, "cipher not initialised"
+
+    .line 5
+    .line 6
+    if-eqz v0, :cond_c
+
+    .line 7
+    .line 8
+    iget-object v3, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->engine:Loj2;
+
+    .line 9
+    .line 10
+    iget-object v3, v3, Loj2;->c:Lka2;
+
+    .line 11
+    .line 12
+    iget v3, v3, Lka2;->b:I
+
+    .line 13
+    .line 14
+    iget-object v4, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->otherKeyParameter:Laj;
+
+    .line 15
+    .line 16
+    const/4 v5, 0x1
+
+    .line 17
+    const/4 v6, 0x2
+
+    .line 18
+    if-nez v4, :cond_0
+
+    .line 19
+    .line 20
+    check-cast v0, Lrj1;
+
+    .line 21
+    .line 22
+    iget-object v0, v0, Lrj1;->b:Lhj1;
+
+    .line 23
+    .line 24
+    iget-object v0, v0, Lhj1;->a:Lcj1;
+
+    .line 25
+    .line 26
+    invoke-virtual {v0}, Lcj1;->l()I
+
+    .line 27
+    .line 28
+    .line 29
+    move-result v0
+
+    .line 30
+    add-int/lit8 v0, v0, 0x7
+
+    .line 31
+    .line 32
+    div-int/lit8 v0, v0, 0x8
+
+    .line 33
+    .line 34
+    mul-int/2addr v0, v6
+
+    .line 35
+    add-int/2addr v0, v5
+
+    .line 36
+    goto :goto_0
+
+    .line 37
+    :cond_0
+    move v0, v1
+
+    .line 38
+    :goto_0
+    iget-object v4, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->buffer:Ljava/io/ByteArrayOutputStream;
+
+    .line 39
+    .line 40
+    invoke-virtual {v4}, Ljava/io/ByteArrayOutputStream;->size()I
+
+    .line 41
+    .line 42
+    .line 43
+    move-result v4
+
+    .line 44
+    add-int/2addr v4, p1
+
+    .line 45
+    iget-object p1, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->engine:Loj2;
+
+    .line 46
+    .line 47
+    iget-object p1, p1, Loj2;->d:Lv24;
+
+    .line 48
+    .line 49
+    iget v7, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->state:I
+
+    .line 50
+    .line 51
+    const/4 v8, 0x3
+
+    .line 52
+    const/4 v9, 0x4
+
+    .line 53
+    if-nez p1, :cond_2
+
+    .line 54
+    .line 55
+    if-eq v7, v6, :cond_1
+
+    .line 56
+    .line 57
+    if-ne v7, v9, :cond_7
+
+    .line 58
+    .line 59
+    :cond_1
+    sub-int/2addr v4, v3
+
+    .line 60
+    sub-int/2addr v4, v0
+
+    .line 61
+    goto :goto_3
+
+    .line 62
+    :cond_2
+    if-eq v7, v5, :cond_6
+
+    .line 63
+    .line 64
+    if-ne v7, v8, :cond_3
+
+    .line 65
+    .line 66
+    goto :goto_2
+
+    .line 67
+    :cond_3
+    if-eq v7, v6, :cond_5
+
+    .line 68
+    .line 69
+    if-ne v7, v9, :cond_4
+
+    .line 70
+    .line 71
+    goto :goto_1
+
+    .line 72
+    :cond_4
+    invoke-static {v2}, Lrk;->n(Ljava/lang/String;)V
+
+    .line 73
+    .line 74
+    .line 75
+    return v1
+
+    .line 76
+    :cond_5
+    :goto_1
+    sub-int/2addr v4, v3
+
+    .line 77
+    sub-int/2addr v4, v0
+
+    .line 78
+    :cond_6
+    :goto_2
+    invoke-virtual {p1, v4}, Lv24;->d(I)I
+
+    .line 79
+    .line 80
+    .line 81
+    move-result v4
+
+    .line 82
+    :cond_7
+    :goto_3
+    iget p0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->state:I
+
+    .line 83
+    .line 84
+    if-eq p0, v5, :cond_b
+
+    .line 85
+    .line 86
+    if-ne p0, v8, :cond_8
+
+    .line 87
+    .line 88
+    goto :goto_5
+
+    .line 89
+    :cond_8
+    if-eq p0, v6, :cond_a
+
+    .line 90
+    .line 91
+    if-ne p0, v9, :cond_9
+
+    .line 92
+    .line 93
+    goto :goto_4
+
+    .line 94
+    :cond_9
+    invoke-static {v2}, Lrk;->n(Ljava/lang/String;)V
+
+    .line 95
+    .line 96
+    .line 97
+    return v1
+
+    .line 98
+    :cond_a
+    :goto_4
+    return v4
+
+    .line 99
+    :cond_b
+    :goto_5
+    add-int/2addr v3, v0
+
+    .line 100
+    add-int/2addr v3, v4
+
+    .line 101
+    return v3
+
+    .line 102
+    :cond_c
+    invoke-static {v2}, Lrk;->n(Ljava/lang/String;)V
+
+    .line 103
+    .line 104
+    .line 105
+    return v1
+.end method
+
+.method public engineGetParameters()Ljava/security/AlgorithmParameters;
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->engineParam:Ljava/security/AlgorithmParameters;
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    iget-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->engineSpec:Lqj2;
+
+    .line 6
+    .line 7
+    if-eqz v0, :cond_0
+
+    .line 8
+    .line 9
+    :try_start_0
+    iget-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->helper:Lft2;
+
+    .line 10
+    .line 11
+    const-string v1, "IES"
+
+    .line 12
+    .line 13
+    check-cast v0, Lbt;
+
+    .line 14
+    .line 15
+    iget-object v0, v0, Lbt;->a:Ljava/lang/Object;
+
+    .line 16
+    .line 17
+    check-cast v0, Lorg/bouncycastle/jce/provider/BouncyCastleProvider;
+
+    .line 18
+    .line 19
+    invoke-static {v1, v0}, Ljava/security/AlgorithmParameters;->getInstance(Ljava/lang/String;Ljava/security/Provider;)Ljava/security/AlgorithmParameters;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object v0
+
+    .line 23
+    iput-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->engineParam:Ljava/security/AlgorithmParameters;
+
+    .line 24
+    .line 25
+    iget-object v1, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->engineSpec:Lqj2;
+
+    .line 26
+    .line 27
+    invoke-virtual {v0, v1}, Ljava/security/AlgorithmParameters;->init(Ljava/security/spec/AlgorithmParameterSpec;)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 28
+    .line 29
+    .line 30
+    goto :goto_0
+
+    .line 31
+    :catch_0
+    move-exception p0
+
+    .line 32
+    new-instance v0, Ljava/lang/RuntimeException;
+
+    .line 33
+    .line 34
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object p0
+
+    .line 38
+    invoke-direct {v0, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    .line 39
+    .line 40
+    .line 41
+    throw v0
+
+    .line 42
+    :cond_0
+    :goto_0
+    iget-object p0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->engineParam:Ljava/security/AlgorithmParameters;
+
+    .line 43
+    .line 44
+    return-object p0
+.end method
+
+.method public engineInit(ILjava/security/Key;Ljava/security/AlgorithmParameters;Ljava/security/SecureRandom;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/security/InvalidKeyException;,
+            Ljava/security/InvalidAlgorithmParameterException;
+        }
+    .end annotation
+
+    .line 140
+    if-eqz p3, :cond_0
+
+    :try_start_0
+    const-class v0, Lqj2;
+
+    invoke-virtual {p3, v0}, Ljava/security/AlgorithmParameters;->getParameterSpec(Ljava/lang/Class;)Ljava/security/spec/AlgorithmParameterSpec;
+
+    move-result-object v0
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    goto :goto_0
+
+    :catch_0
+    move-exception p0
+
+    new-instance p1, Ljava/security/InvalidAlgorithmParameterException;
+
+    new-instance p2, Ljava/lang/StringBuilder;
+
+    const-string p3, "cannot recognise parameters: "
+
+    invoke-direct {p2, p3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {p2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-direct {p1, p0}, Ljava/security/InvalidAlgorithmParameterException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :goto_0
+    iput-object p3, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->engineParam:Ljava/security/AlgorithmParameters;
+
+    invoke-virtual {p0, p1, p2, v0, p4}, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->engineInit(ILjava/security/Key;Ljava/security/spec/AlgorithmParameterSpec;Ljava/security/SecureRandom;)V
+
+    return-void
+.end method
+
+.method public engineInit(ILjava/security/Key;Ljava/security/SecureRandom;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/security/InvalidKeyException;
+        }
+    .end annotation
+
+    .line 139
+    const/4 v0, 0x0
+
+    :try_start_0
+    invoke-virtual {p0, p1, p2, v0, p3}, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->engineInit(ILjava/security/Key;Ljava/security/spec/AlgorithmParameterSpec;Ljava/security/SecureRandom;)V
+    :try_end_0
+    .catch Ljava/security/InvalidAlgorithmParameterException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-void
+
+    :catch_0
+    move-exception p0
+
+    const-string p1, "cannot handle supplied parameter spec: "
+
+    invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0, p1}, Lvt6;->t(Ljava/lang/Object;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public engineInit(ILjava/security/Key;Ljava/security/spec/AlgorithmParameterSpec;Ljava/security/SecureRandom;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/security/InvalidAlgorithmParameterException;,
+            Ljava/security/InvalidKeyException;
+        }
+    .end annotation
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    iput-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->otherKeyParameter:Laj;
+
+    .line 3
+    .line 4
+    if-nez p3, :cond_0
+
+    .line 5
+    .line 6
+    iget v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->ivLength:I
+
+    .line 7
+    .line 8
+    if-nez v0, :cond_0
+
+    .line 9
+    .line 10
+    iget-object p3, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->engine:Loj2;
+
+    .line 11
+    .line 12
+    iget-object p3, p3, Loj2;->d:Lv24;
+
+    .line 13
+    .line 14
+    invoke-static {p3}, Lds8;->ab(Lv24;)Lqj2;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object p3
+
+    .line 18
+    :goto_0
+    iput-object p3, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->engineSpec:Lqj2;
+
+    .line 19
+    .line 20
+    goto :goto_1
+
+    .line 21
+    :cond_0
+    instance-of v0, p3, Lqj2;
+
+    .line 22
+    .line 23
+    if-eqz v0, :cond_9
+
+    .line 24
+    .line 25
+    check-cast p3, Lqj2;
+
+    .line 26
+    .line 27
+    goto :goto_0
+
+    .line 28
+    :goto_1
+    iget-object p3, p3, Lqj2;->e:[B
+
+    .line 29
+    .line 30
+    invoke-static {p3}, Lur2;->p([B)[B
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object p3
+
+    .line 34
+    iget v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->ivLength:I
+
+    .line 35
+    .line 36
+    if-eqz v0, :cond_2
+
+    .line 37
+    .line 38
+    if-eqz p3, :cond_1
+
+    .line 39
+    .line 40
+    array-length p3, p3
+
+    .line 41
+    if-ne p3, v0, :cond_1
+
+    .line 42
+    .line 43
+    goto :goto_2
+
+    .line 44
+    :cond_1
+    new-instance p1, Ljava/security/InvalidAlgorithmParameterException;
+
+    .line 45
+    .line 46
+    new-instance p2, Ljava/lang/StringBuilder;
+
+    .line 47
+    .line 48
+    const-string p3, "NONCE in IES Parameters needs to be "
+
+    .line 49
+    .line 50
+    invoke-direct {p2, p3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 51
+    .line 52
+    .line 53
+    iget p0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->ivLength:I
+
+    .line 54
+    .line 55
+    const-string p3, " bytes long"
+
+    .line 56
+    .line 57
+    invoke-static {p0, p3, p2}, Ld80;->k(ILjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+
+    .line 58
+    .line 59
+    .line 60
+    move-result-object p0
+
+    .line 61
+    invoke-direct {p1, p0}, Ljava/security/InvalidAlgorithmParameterException;-><init>(Ljava/lang/String;)V
+
+    .line 62
+    .line 63
+    .line 64
+    throw p1
+
+    .line 65
+    :cond_2
+    :goto_2
+    const/4 p3, 0x1
+
+    .line 66
+    if-eq p1, p3, :cond_7
+
+    .line 67
+    .line 68
+    const/4 p3, 0x3
+
+    .line 69
+    if-ne p1, p3, :cond_3
+
+    .line 70
+    .line 71
+    goto :goto_5
+
+    .line 72
+    :cond_3
+    const/4 p3, 0x2
+
+    .line 73
+    if-eq p1, p3, :cond_5
+
+    .line 74
+    .line 75
+    const/4 p3, 0x4
+
+    .line 76
+    if-ne p1, p3, :cond_4
+
+    .line 77
+    .line 78
+    goto :goto_3
+
+    .line 79
+    :cond_4
+    const-string p0, "must be passed EC key"
+
+    .line 80
+    .line 81
+    invoke-static {p0}, Lcb7;->i(Ljava/lang/String;)V
+
+    .line 82
+    .line 83
+    .line 84
+    return-void
+
+    .line 85
+    :cond_5
+    :goto_3
+    instance-of p3, p2, Ljava/security/PrivateKey;
+
+    .line 86
+    .line 87
+    if-eqz p3, :cond_6
+
+    .line 88
+    .line 89
+    check-cast p2, Ljava/security/PrivateKey;
+
+    .line 90
+    .line 91
+    invoke-static {p2}, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/ECUtils;->generatePrivateKeyParameter(Ljava/security/PrivateKey;)Laj;
+
+    .line 92
+    .line 93
+    .line 94
+    move-result-object p2
+
+    .line 95
+    :goto_4
+    iput-object p2, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->key:Laj;
+
+    .line 96
+    .line 97
+    goto :goto_6
+
+    .line 98
+    :cond_6
+    const-string p0, "must be passed recipient\'s private EC key for decryption"
+
+    .line 99
+    .line 100
+    invoke-static {p0}, Lcb7;->i(Ljava/lang/String;)V
+
+    .line 101
+    .line 102
+    .line 103
+    return-void
+
+    .line 104
+    :cond_7
+    :goto_5
+    instance-of p3, p2, Ljava/security/PublicKey;
+
+    .line 105
+    .line 106
+    if-eqz p3, :cond_8
+
+    .line 107
+    .line 108
+    check-cast p2, Ljava/security/PublicKey;
+
+    .line 109
+    .line 110
+    invoke-static {p2}, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/ECUtils;->generatePublicKeyParameter(Ljava/security/PublicKey;)Laj;
+
+    .line 111
+    .line 112
+    .line 113
+    move-result-object p2
+
+    .line 114
+    goto :goto_4
+
+    .line 115
+    :goto_6
+    iput-object p4, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->random:Ljava/security/SecureRandom;
+
+    .line 116
+    .line 117
+    iput p1, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->state:I
+
+    .line 118
+    .line 119
+    iget-object p0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->buffer:Ljava/io/ByteArrayOutputStream;
+
+    .line 120
+    .line 121
+    invoke-virtual {p0}, Ljava/io/ByteArrayOutputStream;->reset()V
+
+    .line 122
+    .line 123
+    .line 124
+    return-void
+
+    .line 125
+    :cond_8
+    const-string p0, "must be passed recipient\'s public EC key for encryption"
+
+    .line 126
+    .line 127
+    invoke-static {p0}, Lcb7;->i(Ljava/lang/String;)V
+
+    .line 128
+    .line 129
+    .line 130
+    return-void
+
+    .line 131
+    :cond_9
+    new-instance p0, Ljava/security/InvalidAlgorithmParameterException;
+
+    .line 132
+    .line 133
+    const-string p1, "must be passed IES parameters"
+
+    .line 134
+    .line 135
+    invoke-direct {p0, p1}, Ljava/security/InvalidAlgorithmParameterException;-><init>(Ljava/lang/String;)V
+
+    .line 136
+    .line 137
+    .line 138
+    throw p0
+.end method
+
+.method public engineSetMode(Ljava/lang/String;)V
+    .locals 2
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/security/NoSuchAlgorithmException;
+        }
+    .end annotation
+
+    invoke-static {p1}, Lfu5;->d(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "NONE"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    const/4 p1, 0x0
+
+    iput-boolean p1, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->dhaesMode:Z
+
+    return-void
+
+    :cond_0
+    const-string v1, "DHAES"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->dhaesMode:Z
+
+    return-void
+
+    :cond_1
+    const-string p0, "can\'t support mode "
+
+    invoke-virtual {p0, p1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lrk;->i(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public engineSetPadding(Ljava/lang/String;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljavax/crypto/NoSuchPaddingException;
+        }
+    .end annotation
+
+    invoke-static {p1}, Lfu5;->d(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string p1, "NOPADDING"
+
+    invoke-virtual {p0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const-string p1, "PKCS5PADDING"
+
+    invoke-virtual {p0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-nez p1, :cond_2
+
+    const-string p1, "PKCS7PADDING"
+
+    invoke-virtual {p0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    new-instance p0, Ljavax/crypto/NoSuchPaddingException;
+
+    const-string p1, "padding not available with IESCipher"
+
+    invoke-direct {p0, p1}, Ljavax/crypto/NoSuchPaddingException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :cond_2
+    :goto_0
+    return-void
+.end method
+
+.method public engineUpdate([BII[BI)I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->buffer:Ljava/io/ByteArrayOutputStream;
+
+    invoke-virtual {p0, p1, p2, p3}, Ljava/io/ByteArrayOutputStream;->write([BII)V
+
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public engineUpdate([BII)[B
+    .locals 0
+
+    .line 2
+    iget-object p0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESCipher;->buffer:Ljava/io/ByteArrayOutputStream;
+
+    invoke-virtual {p0, p1, p2, p3}, Ljava/io/ByteArrayOutputStream;->write([BII)V
+
+    const/4 p0, 0x0
+
+    return-object p0
+.end method

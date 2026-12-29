@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/black" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/swipe_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:id="@id/sub_root_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:id="@id/active_layout_title" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="48.0dp">
+                        <View android:id="@id/active_view" android:background="@color/colorPrimary" android:layout_width="5.0dp" android:layout_height="match_parent" />
+                        <TextView android:textSize="16.0sp" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:text="@string/active_subscription" android:layout_centerVertical="true" />
+                    </RelativeLayout>
+                    <androidx.cardview.widget.CardView android:id="@id/active_plan_card_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" android:elevation="10.0dp" app:cardBackgroundColor="@color/gris_semi_oscuro" app:cardCornerRadius="8.0dp">
+                        <LinearLayout android:orientation="horizontal" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="5.0dp" android:layout_marginRight="5.0dp" android:baselineAligned="false">
+                            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:layout_marginEnd="10.0dp">
+                                <TextView android:layout_gravity="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="2.0dp" android:text="@string/user_name_" />
+                                <TextView android:layout_gravity="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="2.0dp" android:text="@string/email_" />
+                                <TextView android:layout_gravity="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/active_plan_" />
+                                <TextView android:layout_gravity="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="2.0dp" android:text="@string/expire_date_" />
+                            </LinearLayout>
+                            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:layout_marginStart="10.0dp">
+                                <TextView android:id="@id/active_user_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="2.0dp" />
+                                <TextView android:id="@id/active_email" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="2.0dp" android:singleLine="true" />
+                                <TextView android:id="@id/active_active_plan" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="2.0dp" />
+                                <TextView android:id="@id/active_expire_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="2.0dp" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/no_current_sub_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp">
+                        <Button android:textColor="@color/white" android:id="@id/upgrade_bt" android:background="@drawable/gris_semi_redondo" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="30.0dp" android:layout_marginTop="15.0dp" android:layout_marginRight="30.0dp" android:text="@string/upgrade_membership" android:textAllCaps="false" />
+                    </LinearLayout>
+                </LinearLayout>
+                <RelativeLayout android:orientation="horizontal" android:id="@id/history_layout_title" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginTop="8.0dp">
+                    <View android:id="@id/history_view" android:background="@color/colorPrimary" android:layout_width="5.0dp" android:layout_height="match_parent" />
+                    <TextView android:textSize="16.0sp" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:text="Historial de subscripciones" android:layout_centerVertical="true" />
+                </RelativeLayout>
+                <TextView android:textSize="15.0sp" android:layout_gravity="center" android:id="@id/no_history_tv" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="40.0dp" android:text="@string/no_subscription_history" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" />
+                <LinearLayout android:orientation="vertical" android:id="@id/sub_history_layout" android:padding="5.0dp" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:orientation="horizontal" android:id="@id/history_header_layout" android:background="@drawable/gris_semi_redondo" android:paddingLeft="5.0dp" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp">
+                        <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="#" android:layout_weight="0.3" />
+                        <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginRight="4.0dp" android:text="@string/plan" android:layout_weight="1.0" />
+                        <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/p_date" android:layout_weight="1.0" />
+                        <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/from" android:layout_weight="1.0" />
+                        <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/to" android:layout_weight="1.0" />
+                        <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/status" android:layout_weight="1.0" />
+                    </LinearLayout>
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/inactive_sub_rv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+    <ProgressBar android:id="@id/progress_bar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/coordinator_lyt" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/view_empty_state_panel" />
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</RelativeLayout>

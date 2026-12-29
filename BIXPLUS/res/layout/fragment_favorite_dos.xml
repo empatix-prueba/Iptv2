@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@color/black_window" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:background="@drawable/fondo_combinado" android:layout_width="match_parent" android:layout_height="550.0dp" />
+    <RelativeLayout android:id="@id/fullScreenBar" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:orientation="horizontal" android:id="@id/todo" android:layout_width="match_parent" android:layout_height="100.0dp">
+            <TextView android:textSize="30.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Favoritos" android:layout_centerVertical="true" android:layout_marginStart="20.0dp" />
+        </RelativeLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView" android:scrollbars="vertical" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:scrollingCache="true" android:layout_above="@id/adView" android:layout_below="@id/todo" />
+        <RelativeLayout android:gravity="center" android:layout_gravity="center" android:id="@id/adView" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+        <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/coordinator_lyt" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+            <include android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/view_empty_state_panel" />
+        </androidx.coordinatorlayout.widget.CoordinatorLayout>
+    </RelativeLayout>
+</RelativeLayout>

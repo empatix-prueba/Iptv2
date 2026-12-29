@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">Fast forward %d second</item>
+        <item quantity="other">Fast forward %d seconds</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">Rewind %d second</item>
+        <item quantity="other">Rewind %d seconds</item>
+    </plurals>
+    <plurals name="live_tv_grid_sources_count">
+        <item quantity="one">%1$d fuente</item>
+        <item quantity="other">%1$d fuentes</item>
+    </plurals>
+    <plurals name="live_tv_sources_dialog_subtitle">
+        <item quantity="one">Elige la fuente disponible</item>
+        <item quantity="other">Elige una de las %1$d fuentes disponibles</item>
+    </plurals>
+    <plurals name="magic_episode_count">
+        <item quantity="one">%1$d episodio</item>
+        <item quantity="other">%1$d episodios</item>
+    </plurals>
+    <plurals name="magic_subtitle_available">
+        <item quantity="one">%1$d pista disponible</item>
+        <item quantity="other">%1$d pistas disponibles</item>
+    </plurals>
+    <plurals name="magic_unlocked_range">
+        <item quantity="one">Ya tienes %1$d episodio disponible.</item>
+        <item quantity="other">Ya tienes %1$d episodios disponibles.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d new notification</item>
+        <item quantity="other">%d new notifications</item>
+    </plurals>
+    <plurals name="search_history_dialog_count">
+        <item quantity="one">%1$d de %2$d resultado guardado</item>
+        <item quantity="other">%1$d de %2$d resultados guardados</item>
+    </plurals>
+    <plurals name="search_history_items_deleted">
+        <item quantity="one">%d elemento eliminado</item>
+        <item quantity="other">%d elementos eliminados</item>
+    </plurals>
+    <plurals name="search_history_selected_count">
+        <item quantity="one">%d seleccionado</item>
+        <item quantity="other">%d seleccionados</item>
+    </plurals>
+    <plurals name="servers_count">
+        <item quantity="one">%d servidor disponible</item>
+        <item quantity="other">%d servidores disponibles</item>
+    </plurals>
+    <plurals name="sports_events_available">
+        <item quantity="one">%d evento disponible</item>
+        <item quantity="other">%d eventos disponibles</item>
+    </plurals>
+    <plurals name="tv_login_ad_count">
+        <item quantity="one">%1$d anuncio</item>
+        <item quantity="other">%1$d anuncios</item>
+    </plurals>
+    <plurals name="tv_login_duration_days">
+        <item quantity="one">%1$d día</item>
+        <item quantity="other">%1$d días</item>
+    </plurals>
+    <plurals name="tv_login_reward_cta">
+        <item quantity="one">Continuar con %1$d anuncio</item>
+        <item quantity="other">Continuar con %1$d anuncios</item>
+    </plurals>
+    <plurals name="tv_login_reward_option">
+        <item quantity="one">"%1$d anuncio
+%2$d días"</item>
+        <item quantity="other">"%1$d anuncios
+%2$d días"</item>
+    </plurals>
+    <plurals name="tv_login_reward_preview">
+        <item quantity="one">Tu TV quedará activa durante %1$d día</item>
+        <item quantity="other">Tu TV quedará activa durante %1$d días</item>
+    </plurals>
+</resources>

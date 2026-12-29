@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <layout name="layout_live_tv_stage">@layout/layout_live_tv_stage_full</layout>
+</resources>

@@ -1,0 +1,53 @@
+.class public final Lorg/bouncycastle/jcajce/provider/asymmetric/edec/KeyAgreementSpi$X448withSHA512CKDF;
+.super Lorg/bouncycastle/jcajce/provider/asymmetric/edec/KeyAgreementSpi;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lorg/bouncycastle/jcajce/provider/asymmetric/edec/KeyAgreementSpi;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "X448withSHA512CKDF"
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 2
+
+    .line 1
+    new-instance v0, Laj0;
+
+    .line 2
+    .line 3
+    sget v1, Lpc1;->a:I
+
+    .line 4
+    .line 5
+    new-instance v1, Lc55;
+
+    .line 6
+    .line 7
+    invoke-direct {v1}, Lc55;-><init>()V
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-direct {v0, v1}, Laj0;-><init>(Loc1;)V
+
+    .line 11
+    .line 12
+    .line 13
+    const-string v1, "X448withSHA512CKDF"
+
+    .line 14
+    .line 15
+    invoke-direct {p0, v1, v0}, Lorg/bouncycastle/jcajce/provider/asymmetric/edec/KeyAgreementSpi;-><init>(Ljava/lang/String;Lg81;)V
+
+    .line 16
+    .line 17
+    .line 18
+    return-void
+.end method

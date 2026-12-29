@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/home_new_icon" android:id="@id/navigation_adult_home" android:title="@string/home" />
+    <item android:icon="@drawable/ic_descubrir" android:id="@id/navigation_adult_discover" android:title="@string/adult_mode_discover_nav" />
+    <item android:icon="@drawable/favorite_2_new_icon" android:id="@id/navigation_adult_favorites" android:title="@string/favorite" />
+    <item android:icon="@drawable/play_24" android:id="@id/navigation_adult_tiktok" android:title="@string/adult_mode_tiktok_nav" />
+    <item android:icon="@drawable/outline_settings_24" android:id="@id/navigation_adult_settings" android:title="@string/settings" />
+</menu>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:startColor="#f2f5d977" android:endColor="#e6d99b36" android:angle="0.0" />
+            <corners android:radius="12.0dp" />
+            <stroke android:width="2.0dp" android:color="#e6ffe9a0" />
+        </shape>
+    </item>
+    <item android:drawable="@drawable/bg_reflection_field_accent" android:left="4.0dp" android:top="2.0dp" android:right="4.0dp" android:bottom="34.0dp" />
+</layer-list>

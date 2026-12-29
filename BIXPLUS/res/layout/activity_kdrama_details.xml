@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/kdrama_root" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/kdrama_backdrop" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:contentDescription="@null" />
+    <View android:background="@drawable/gradient_black_transparent" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <androidx.core.widget.NestedScrollView android:id="@id/kdrama_details_scroll" android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/kdrama_toolbar" android:paddingTop="14.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="16.0dp" android:paddingEnd="16.0dp">
+                <ImageButton android:id="@id/kdrama_back" android:background="@drawable/bg_details_back_circle" android:padding="10.0dp" android:layout_width="42.0dp" android:layout_height="42.0dp" android:src="@null" android:contentDescription="@string/player_back" app:tint="@color/white" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/kdrama_info" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="24.0dp" android:paddingEnd="24.0dp">
+                <FrameLayout android:background="@drawable/bg_continue_watching_poster_frame" android:padding="1.0dp" android:layout_width="192.0dp" android:layout_height="282.0dp" android:elevation="10.0dp">
+                    <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="match_parent" app:cardBackgroundColor="#171a20" app:cardCornerRadius="15.0dp" app:cardElevation="0.0dp" app:cardPreventCornerOverlap="false" app:cardUseCompatPadding="false">
+                        <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                            <ImageView android:id="@id/kdrama_poster" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/poster_placeholder" android:scaleType="centerCrop" android:contentDescription="@null" />
+                            <ProgressBar android:layout_gravity="bottom" android:id="@id/kdrama_poster_progress" android:visibility="gone" android:layout_width="match_parent" android:layout_height="8.0dp" android:layout_marginBottom="10.0dp" android:max="100" android:progress="0" android:progressDrawable="@drawable/progress_bar_watch_now_poster" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" android:elevation="4.0dp" style="?android:progressBarStyleHorizontal" />
+                        </FrameLayout>
+                    </androidx.cardview.widget.CardView>
+                </FrameLayout>
+                <TextView android:textSize="24.0sp" android:textStyle="bold" android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:id="@id/kdrama_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:maxLines="2" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="9.0dp">
+                    <TextView android:textSize="12.0sp" android:textColor="#b3ffffff" android:id="@id/kdrama_year" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <TextView android:textSize="12.0sp" android:textColor="#4dffffff" android:id="@id/kdrama_meta_divider" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/magic_metadata_separator" android:layout_marginStart="8.0dp" android:layout_marginEnd="8.0dp" />
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/kdrama_rating_badge" android:background="@drawable/bg_rating_badge" android:paddingTop="3.0dp" android:paddingBottom="3.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="8.0dp" android:paddingEnd="8.0dp">
+                        <TextView android:textSize="11.0sp" android:textColor="#ffd700" android:id="@id/kdrama_rating_stars" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                        <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/kdrama_score" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="5.0dp" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/kdrama_play" android:background="@drawable/bg_details_watch_now" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_marginTop="18.0dp" android:paddingStart="20.0dp" android:paddingEnd="20.0dp">
+                    <ImageView android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ic_play_sencillo" android:contentDescription="@null" app:tint="@color/black" />
+                    <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/black" android:id="@id/kdrama_play_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/reproducir" android:layout_marginStart="10.0dp" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/kdrama_detail_card" android:background="@drawable/bg_details_info_card" android:paddingTop="20.0dp" android:paddingBottom="26.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18.0dp">
+                <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/sinopsis" android:paddingStart="20.0dp" android:paddingEnd="20.0dp" />
+                <TextView android:textSize="14.0sp" android:textColor="#a6ffffff" android:id="@id/kdrama_description" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:lineSpacingExtra="3.0dp" android:paddingStart="20.0dp" android:paddingEnd="20.0dp" />
+                <LinearLayout android:orientation="vertical" android:id="@id/kdrama_genre_section" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18.0dp">
+                    <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/details_genres_title" android:paddingStart="20.0dp" android:paddingEnd="20.0dp" />
+                    <HorizontalScrollView android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:paddingStart="20.0dp" android:paddingEnd="20.0dp">
+                        <LinearLayout android:orientation="horizontal" android:id="@id/kdrama_genre_chips" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    </HorizontalScrollView>
+                </LinearLayout>
+                <View android:background="#14ffffff" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginTop="20.0dp" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" />
+                <LinearLayout android:orientation="vertical" android:id="@id/kdrama_season_section" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/white" android:paddingTop="18.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/magic_kdrama_seasons" android:paddingStart="20.0dp" android:paddingEnd="20.0dp" />
+                    <HorizontalScrollView android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:paddingStart="20.0dp" android:paddingEnd="20.0dp">
+                        <LinearLayout android:orientation="horizontal" android:id="@id/kdrama_season_chips" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    </HorizontalScrollView>
+                </LinearLayout>
+                <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/kdrama_episode_heading" android:paddingTop="18.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/magic_episodes" android:paddingStart="20.0dp" android:paddingEnd="20.0dp" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/kdrama_episode_list" android:paddingBottom="8.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:overScrollMode="never" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" android:nestedScrollingEnabled="false" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/kdrama_state" android:padding="28.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ProgressBar android:id="@id/kdrama_state_progress" android:layout_width="34.0dp" android:layout_height="34.0dp" android:indeterminateTint="#e4be49" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/grey_20" android:gravity="center" android:id="@id/kdrama_state_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="@string/magic_loading_detail" />
+        <TextView android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/kdrama_retry" android:background="@drawable/bg_slider_metadata_chip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="42.0dp" android:layout_marginTop="16.0dp" android:minWidth="120.0dp" android:text="@string/magic_retry" android:paddingStart="18.0dp" android:paddingEnd="18.0dp" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/kdrama_player_container" android:background="@color/black" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" android:elevation="24.0dp">
+        <androidx.media3.ui.PlayerView android:id="@id/kdrama_player" android:layout_width="match_parent" android:layout_height="match_parent" app:animation_enabled="true" app:controller_layout_id="@layout/custom_exo_layout_kdrama" app:fastforward_icon="@drawable/rounded_keyboard_double_arrow_right_24" app:keep_content_on_player_reset="true" app:resize_mode="fit" app:rewind_icon="@drawable/rounded_keyboard_double_arrow_left_24" app:show_buffering="when_playing" app:show_shuffle_button="false" app:show_subtitle_button="false" app:show_vr_button="false" app:surface_type="texture_view" app:use_controller="true" />
+        <FrameLayout android:id="@id/kdrama_player_episode_panel" android:background="#b8000000" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" android:elevation="6.0dp">
+            <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/kdrama_player_episode_panel_card" android:background="@drawable/bg_kdrama_player_episode_panel" android:paddingTop="16.0dp" android:paddingBottom="12.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="246.0dp" android:paddingStart="24.0dp" android:paddingEnd="24.0dp">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="44.0dp">
+                    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/magic_episode_list" />
+                        <TextView android:textSize="11.0sp" android:textColor="#a6ffffff" android:id="@id/kdrama_player_episode_counter" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dp" />
+                    </LinearLayout>
+                    <ImageButton android:id="@id/kdrama_player_episode_close" android:background="@drawable/bg_details_back_circle" android:padding="11.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_close" android:contentDescription="@string/in_app_message_close" app:tint="@color/white" />
+                </LinearLayout>
+                <HorizontalScrollView android:id="@id/kdrama_player_season_scroll" android:visibility="gone" android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="48.0dp">
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/kdrama_player_season_chips" android:layout_width="wrap_content" android:layout_height="match_parent" />
+                </HorizontalScrollView>
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/kdrama_player_episode_grid" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="136.0dp" android:overScrollMode="never" android:paddingStart="0.0dp" android:paddingEnd="20.0dp" />
+            </LinearLayout>
+        </FrameLayout>
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/kdrama_player_loading" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ProgressBar android:id="@id/kdrama_player_progress" android:layout_width="32.0dp" android:layout_height="32.0dp" android:indeterminateTint="#e4be49" />
+            <TextView android:textSize="13.0sp" android:textColor="@color/white" android:id="@id/kdrama_player_status" android:background="@drawable/bg_player_loading_card" android:paddingTop="11.0dp" android:paddingBottom="11.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/magic_resolving_episode" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" android:layout_marginStart="10.0dp" />
+        </LinearLayout>
+    </FrameLayout>
+</FrameLayout>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/adView">
+        <RelativeLayout android:id="@id/todo" android:background="@color/gris_oscuro_status_bar" android:layout_width="match_parent" android:layout_height="80.0dp">
+            <TextView android:textSize="24.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Favoritos" android:layout_centerInParent="true" />
+            <ImageButton android:id="@id/back" android:background="@color/transparent" android:padding="10.0dp" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@null" android:layout_centerVertical="true" android:layout_marginStart="20.0dp" android:layout_alignParentStart="true" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/cargaContenido" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent">
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/swipe_layout" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+                        <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView" android:scrollbars="vertical" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:scrollingCache="true" />
+                    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+                </LinearLayout>
+                <ProgressBar android:id="@id/item_progress_bar" android:padding="5.0dp" android:visibility="gone" android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+            <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/coordinator_lyt" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+                <include android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/view_empty_state_panel" />
+            </androidx.coordinatorlayout.widget.CoordinatorLayout>
+        </RelativeLayout>
+    </LinearLayout>
+    <ProgressBar android:id="@id/progressCarga" android:layout_width="wrap_content" android:layout_height="wrap_content" android:indeterminate="true" android:indeterminateDrawable="@drawable/progress_custom" android:layout_centerInParent="true" />
+    <RelativeLayout android:gravity="center" android:layout_gravity="center" android:id="@id/adView" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ad_banner_content_spacing" android:layout_alignParentBottom="true" />
+</RelativeLayout>

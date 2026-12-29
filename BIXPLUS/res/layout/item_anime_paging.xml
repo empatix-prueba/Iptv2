@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="56.0dp" android:importantForAccessibility="yes"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar android:layout_width="24.0dp" android:layout_height="24.0dp" android:contentDescription="@null" android:indeterminateTint="@color/white" style="@style/Widget.AppCompat.ProgressBar" />
+    <TextView android:textSize="12.0sp" android:textColor="#b7bcc5" android:id="@id/anime_paging_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="10.0dp" android:accessibilityLiveRegion="polite" />
+</LinearLayout>

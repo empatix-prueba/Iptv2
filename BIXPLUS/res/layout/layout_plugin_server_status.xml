@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/plugin_server_status" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="16.0dp" android:paddingEnd="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar android:id="@id/plugin_server_status_progress" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_marginEnd="12.0dp" android:indeterminateTint="#e4be49" />
+    <TextView android:textSize="13.0sp" android:textColor="#b8c3d0" android:id="@id/plugin_server_status_text" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:accessibilityLiveRegion="polite" />
+    <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="#f5d977" android:gravity="center" android:id="@id/plugin_server_status_retry" android:background="@drawable/bg_settings_row_ripple" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="48.0dp" android:text="@string/plugins_retry" android:paddingStart="10.0dp" android:paddingEnd="10.0dp" android:layout_marginStart="8.0dp" />
+</LinearLayout>

@@ -1,0 +1,118 @@
+.class public final synthetic Lcom/google/android/gms/cast/zzay;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/google/android/gms/common/api/internal/RemoteCall;
+
+
+# instance fields
+.field public final synthetic a:Lcom/google/android/gms/cast/zzbt;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/google/android/gms/cast/zzbt;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/google/android/gms/cast/zzay;->a:Lcom/google/android/gms/cast/zzbt;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final accept(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 2
+
+    .line 1
+    check-cast p1, Lcom/google/android/gms/cast/internal/zzx;
+
+    .line 2
+    .line 3
+    check-cast p2, Lcom/google/android/gms/tasks/TaskCompletionSource;
+
+    .line 4
+    .line 5
+    invoke-virtual {p1}, Lcom/google/android/gms/common/internal/BaseGmsClient;->getService()Landroid/os/IInterface;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    check-cast v0, Lcom/google/android/gms/cast/internal/zzag;
+
+    .line 10
+    .line 11
+    iget-object p0, p0, Lcom/google/android/gms/cast/zzay;->a:Lcom/google/android/gms/cast/zzbt;
+
+    .line 12
+    .line 13
+    iget-object p0, p0, Lcom/google/android/gms/cast/zzbt;->a:Lcom/google/android/gms/cast/b;
+
+    .line 14
+    .line 15
+    invoke-virtual {v0}, Lcom/google/android/gms/internal/cast/zza;->hh()Landroid/os/Parcel;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object v1
+
+    .line 19
+    invoke-static {v1, p0}, Lcom/google/android/gms/internal/cast/zzc;->d(Landroid/os/Parcel;Landroid/os/IInterface;)V
+
+    .line 20
+    .line 21
+    .line 22
+    const/16 p0, 0x12
+
+    .line 23
+    .line 24
+    invoke-virtual {v0, p0, v1}, Lcom/google/android/gms/internal/cast/zza;->i1(ILandroid/os/Parcel;)V
+
+    .line 25
+    .line 26
+    .line 27
+    invoke-virtual {p1}, Lcom/google/android/gms/common/internal/BaseGmsClient;->getService()Landroid/os/IInterface;
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-object p0
+
+    .line 31
+    check-cast p0, Lcom/google/android/gms/cast/internal/zzag;
+
+    .line 32
+    .line 33
+    const/16 p1, 0x11
+
+    .line 34
+    .line 35
+    invoke-virtual {p0}, Lcom/google/android/gms/internal/cast/zza;->hh()Landroid/os/Parcel;
+
+    .line 36
+    .line 37
+    .line 38
+    move-result-object v0
+
+    .line 39
+    invoke-virtual {p0, p1, v0}, Lcom/google/android/gms/internal/cast/zza;->i1(ILandroid/os/Parcel;)V
+
+    .line 40
+    .line 41
+    .line 42
+    const/4 p0, 0x0
+
+    .line 43
+    invoke-virtual {p2, p0}, Lcom/google/android/gms/tasks/TaskCompletionSource;->setResult(Ljava/lang/Object;)V
+
+    .line 44
+    .line 45
+    .line 46
+    return-void
+.end method

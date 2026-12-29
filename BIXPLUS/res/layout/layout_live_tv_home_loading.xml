@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/live_tv_home_row_min_height" android:accessibilityLiveRegion="polite"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar android:layout_width="20.0dp" android:layout_height="20.0dp" android:indeterminate="true" android:importantForAccessibility="no" android:indeterminateTint="#e4be49" />
+    <TextView android:textSize="13.0sp" android:textColor="#b5b0b6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/live_tv_home_loading" android:layout_marginStart="12.0dp" />
+</LinearLayout>

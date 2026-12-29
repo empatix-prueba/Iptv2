@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/bg_search_bar_modern" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginTop="12.0dp" android:layout_marginBottom="12.0dp" android:paddingStart="14.0dp" android:paddingEnd="12.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp">
+            <ImageView android:layout_width="22.0dp" android:layout_height="22.0dp" android:src="@null" android:contentDescription="@null" app:tint="@color/grey_20" />
+            <EditText android:textSize="14.0sp" android:textColor="@color/white" android:textColorHint="@color/grey_40" android:id="@id/magic_catalog_search" android:background="@android:color/transparent" android:padding="0.0dp" android:layout_width="0.0dp" android:layout_height="match_parent" android:hint="@string/magic_catalog_search_hint" android:maxLines="1" android:layout_weight="1.0" android:inputType="text" android:imeOptions="actionSearch" android:layout_marginStart="10.0dp" android:importantForAutofill="no" />
+            <ProgressBar android:id="@id/magic_catalog_search_progress" android:visibility="gone" android:layout_width="22.0dp" android:layout_height="22.0dp" android:indeterminateTint="#e4be49" />
+        </LinearLayout>
+        <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/magic_catalog_refresh" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/magic_catalog_list" android:paddingTop="2.0dp" android:paddingBottom="28.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+        <ProgressBar android:layout_gravity="center_horizontal" android:id="@id/magic_catalog_more_progress" android:visibility="gone" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginTop="4.0dp" android:layout_marginBottom="12.0dp" android:indeterminateTint="#e4be49" style="?android:progressBarStyleSmall" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/magic_catalog_state" android:padding="28.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="19.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/magic_catalog_state_title" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="13.0sp" android:textColor="@color/grey_40" android:gravity="center" android:id="@id/magic_catalog_state_message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7.0dp" />
+        <TextView android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/magic_catalog_retry" android:background="@drawable/bg_slider_metadata_chip" android:layout_width="wrap_content" android:layout_height="42.0dp" android:layout_marginTop="18.0dp" android:minWidth="120.0dp" android:text="@string/magic_retry" android:paddingStart="18.0dp" android:paddingEnd="18.0dp" />
+    </LinearLayout>
+</FrameLayout>

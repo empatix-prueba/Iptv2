@@ -1,0 +1,206 @@
+.class public final Lcom/google/android/gms/internal/cast/zzcd;
+.super Lcom/google/android/gms/cast/framework/media/uicontroller/UIController;
+.source "SourceFile"
+
+
+# instance fields
+.field public final b:Landroid/widget/TextView;
+
+.field public final c:Ljava/util/ArrayList;
+
+
+# direct methods
+.method public constructor <init>(Landroid/widget/TextView;Ljava/util/List;)V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    new-instance v0, Ljava/util/ArrayList;
+
+    .line 5
+    .line 6
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 7
+    .line 8
+    .line 9
+    iput-object v0, p0, Lcom/google/android/gms/internal/cast/zzcd;->c:Ljava/util/ArrayList;
+
+    .line 10
+    .line 11
+    iput-object p1, p0, Lcom/google/android/gms/internal/cast/zzcd;->b:Landroid/widget/TextView;
+
+    .line 12
+    .line 13
+    invoke-virtual {v0, p2}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+
+    .line 14
+    .line 15
+    .line 16
+    return-void
+.end method
+
+
+# virtual methods
+.method public final b()V
+    .locals 7
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/gms/cast/framework/media/uicontroller/UIController;->a:Lcom/google/android/gms/cast/framework/media/RemoteMediaClient;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_5
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/google/android/gms/cast/framework/media/RemoteMediaClient;->i()Z
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v1
+
+    .line 9
+    if-nez v1, :cond_0
+
+    .line 10
+    .line 11
+    goto :goto_0
+
+    .line 12
+    :cond_0
+    invoke-virtual {v0}, Lcom/google/android/gms/cast/framework/media/RemoteMediaClient;->f()Lcom/google/android/gms/cast/MediaStatus;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v0
+
+    .line 16
+    invoke-static {v0}, Lcom/google/android/gms/common/internal/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object v0
+
+    .line 20
+    check-cast v0, Lcom/google/android/gms/cast/MediaStatus;
+
+    .line 21
+    .line 22
+    iget-object v0, v0, Lcom/google/android/gms/cast/MediaStatus;->a:Lcom/google/android/gms/cast/MediaInfo;
+
+    .line 23
+    .line 24
+    if-nez v0, :cond_1
+
+    .line 25
+    .line 26
+    goto :goto_0
+
+    .line 27
+    :cond_1
+    iget-object v0, v0, Lcom/google/android/gms/cast/MediaInfo;->d:Lcom/google/android/gms/cast/MediaMetadata;
+
+    .line 28
+    .line 29
+    if-nez v0, :cond_2
+
+    .line 30
+    .line 31
+    goto :goto_0
+
+    .line 32
+    :cond_2
+    iget-object v1, p0, Lcom/google/android/gms/internal/cast/zzcd;->c:Ljava/util/ArrayList;
+
+    .line 33
+    .line 34
+    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
+
+    .line 35
+    .line 36
+    .line 37
+    move-result v2
+
+    .line 38
+    const/4 v3, 0x0
+
+    .line 39
+    :cond_3
+    iget-object v4, p0, Lcom/google/android/gms/internal/cast/zzcd;->b:Landroid/widget/TextView;
+
+    .line 40
+    .line 41
+    if-ge v3, v2, :cond_4
+
+    .line 42
+    .line 43
+    invoke-virtual {v1, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    .line 44
+    .line 45
+    .line 46
+    move-result-object v5
+
+    .line 47
+    add-int/lit8 v3, v3, 0x1
+
+    .line 48
+    .line 49
+    check-cast v5, Ljava/lang/String;
+
+    .line 50
+    .line 51
+    iget-object v6, v0, Lcom/google/android/gms/cast/MediaMetadata;->b:Landroid/os/Bundle;
+
+    .line 52
+    .line 53
+    invoke-virtual {v6, v5}, Landroid/os/BaseBundle;->containsKey(Ljava/lang/String;)Z
+
+    .line 54
+    .line 55
+    .line 56
+    move-result v6
+
+    .line 57
+    if-eqz v6, :cond_3
+
+    .line 58
+    .line 59
+    invoke-virtual {v0, v5}, Lcom/google/android/gms/cast/MediaMetadata;->gg(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 60
+    .line 61
+    .line 62
+    move-result-object p0
+
+    .line 63
+    invoke-virtual {v4, p0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 64
+    .line 65
+    .line 66
+    return-void
+
+    .line 67
+    :cond_4
+    const-string p0, ""
+
+    .line 68
+    .line 69
+    invoke-virtual {v4, p0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 70
+    .line 71
+    .line 72
+    :cond_5
+    :goto_0
+    return-void
+.end method

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:focusable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:id="@id/continue_watching_lyt" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp">
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/section_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/continuar_viendo" />
+            <TextView android:textSize="12.0sp" android:textColor="#b5b0b6" android:id="@id/section_subtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="Reanudar desde tu historial de navegación" />
+        </LinearLayout>
+        <ImageButton android:layout_gravity="end" android:id="@id/btn_more_cw" android:background="@drawable/bg_slider_metadata_chip" android:padding="10.0dp" android:focusable="true" android:clickable="true" android:layout_width="42.0dp" android:layout_height="42.0dp" android:contentDescription="@string/historial_clear" app:srcCompat="@drawable/ic_twotone_delete_sweep_24" app:tint="#e7ecf2" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/continue_watching_rv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" />
+</LinearLayout>

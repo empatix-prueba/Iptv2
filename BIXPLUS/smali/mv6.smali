@@ -1,0 +1,97 @@
+.class public final synthetic Lmv6;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Le42;
+
+
+# instance fields
+.field public final synthetic a:I
+
+.field public final synthetic b:Lnv6;
+
+.field public final synthetic c:Ly55;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lnv6;Ly55;I)V
+    .locals 0
+
+    .line 1
+    iput p3, p0, Lmv6;->a:I
+
+    iput-object p1, p0, Lmv6;->b:Lnv6;
+
+    iput-object p2, p0, Lmv6;->c:Ly55;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 3
+
+    .line 1
+    iget v0, p0, Lmv6;->a:I
+
+    .line 2
+    .line 3
+    sget-object v1, Lzc6;->a:Lzc6;
+
+    .line 4
+    .line 5
+    iget-object v2, p0, Lmv6;->c:Ly55;
+
+    .line 6
+    .line 7
+    iget-object p0, p0, Lmv6;->b:Lnv6;
+
+    .line 8
+    .line 9
+    check-cast p1, Lgi;
+
+    .line 10
+    .line 11
+    packed-switch v0, :pswitch_data_0
+
+    .line 12
+    .line 13
+    .line 14
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 15
+    .line 16
+    .line 17
+    invoke-virtual {p0, v2, p1}, Lnv6;->b(Ly55;Lgi;)V
+
+    .line 18
+    .line 19
+    .line 20
+    return-object v1
+
+    .line 21
+    :pswitch_0
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 22
+    .line 23
+    .line 24
+    invoke-virtual {p0, v2, p1}, Lnv6;->a(Ly55;Lgi;)V
+
+    .line 25
+    .line 26
+    .line 27
+    return-object v1
+
+    .line 28
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method

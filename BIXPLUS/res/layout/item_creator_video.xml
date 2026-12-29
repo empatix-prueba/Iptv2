@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_creator_wallet_list_card" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:id="@id/creator_video_title" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:textSize="11.0sp" android:textColor="#aaffffff" android:id="@id/creator_video_meta" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+        <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="#d8f3ff" android:id="@id/creator_video_validation_status" android:background="@drawable/bg_creator_status_pending" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="8.0dp" android:paddingEnd="8.0dp" />
+        <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="#d8f3ff" android:id="@id/creator_video_payment_status" android:background="@drawable/bg_creator_status_pending" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="8.0dp" android:paddingEnd="8.0dp" android:layout_marginStart="6.0dp" />
+        <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="#a0ffd4" android:gravity="end" android:id="@id/creator_video_amount" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="8.0dp" />
+    </LinearLayout>
+    <View android:background="#14ffffff" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginTop="10.0dp" android:layout_marginBottom="8.0dp" />
+    <LinearLayout android:gravity="end" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="#d4eeff" android:gravity="center" android:id="@id/creator_video_edit" android:background="@drawable/bg_glass_secondary_button" android:layout_width="wrap_content" android:layout_height="30.0dp" android:text="@string/creator_edit" android:paddingStart="12.0dp" android:paddingEnd="12.0dp" />
+        <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="#ff9f9f" android:gravity="center" android:id="@id/creator_video_delete" android:background="@drawable/bg_glass_secondary_button" android:layout_width="wrap_content" android:layout_height="30.0dp" android:text="@string/creator_delete" android:paddingStart="12.0dp" android:paddingEnd="12.0dp" android:layout_marginStart="8.0dp" />
+    </LinearLayout>
+</LinearLayout>

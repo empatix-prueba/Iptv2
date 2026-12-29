@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="?selectableItemBackground" android:padding="8.0dp" android:focusable="true" android:clickable="true" android:layout_width="90.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.imageview.ShapeableImageView android:id="@id/cast_iv" android:layout_width="60.0dp" android:layout_height="60.0dp" android:src="@drawable/poster_placeholder" android:scaleType="centerCrop" app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.Zuper.Circle" />
+    <TextView android:ellipsize="end" android:gravity="center" android:id="@id/crew_name_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:maxLines="2" />
+</LinearLayout>

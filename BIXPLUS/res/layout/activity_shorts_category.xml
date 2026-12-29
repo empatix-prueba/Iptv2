@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/shorts_category_root" android:background="@color/black_window" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@drawable/fondo_combinado" android:layout_width="match_parent" android:layout_height="280.0dp" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/shorts_category_toolbar" android:paddingTop="16.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="16.0dp" android:paddingEnd="16.0dp">
+            <ImageButton android:id="@id/shorts_category_back" android:background="@drawable/bg_header_icon_button" android:layout_width="44.0dp" android:layout_height="44.0dp" android:src="@null" android:scaleType="centerInside" android:contentDescription="@string/search_back" />
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="14.0dp">
+                <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="@color/white" android:ellipsize="end" android:id="@id/shorts_category_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" />
+                <TextView android:textSize="12.0sp" android:textColor="#b5b0b6" android:id="@id/magic_section_subtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/magic_shorts_category_subtitle" />
+            </LinearLayout>
+        </LinearLayout>
+        <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/shorts_category_refresh" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/shorts_category_list" android:paddingTop="6.0dp" android:paddingBottom="28.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+        <ProgressBar android:layout_gravity="center_horizontal" android:id="@id/shorts_category_more_progress" android:visibility="gone" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginTop="4.0dp" android:layout_marginBottom="12.0dp" android:indeterminateTint="#e4be49" style="?android:progressBarStyleSmall" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/shorts_category_state" android:padding="28.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="19.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/shorts_category_state_title" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="13.0sp" android:textColor="@color/grey_40" android:gravity="center" android:id="@id/shorts_category_state_message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7.0dp" />
+        <TextView android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/shorts_category_retry" android:background="@drawable/bg_reflective_action_toggle" android:layout_width="wrap_content" android:layout_height="42.0dp" android:layout_marginTop="18.0dp" android:minWidth="120.0dp" android:text="@string/magic_retry" android:paddingStart="18.0dp" android:paddingEnd="18.0dp" />
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/black_window" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:background="@drawable/fondo_combinado" android:layout_width="match_parent" android:layout_height="550.0dp" />
+    <LinearLayout android:orientation="vertical" android:id="@id/live_tv_favorites_content" android:paddingTop="4.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="64.0dp" android:paddingStart="16.0dp" android:paddingEnd="16.0dp">
+            <ImageButton android:id="@id/live_tv_favorites_back" android:background="@drawable/bg_header_icon_button" android:padding="13.0dp" android:layout_width="48.0dp" android:layout_height="48.0dp" android:contentDescription="@string/plugins_close" app:srcCompat="@drawable/ic_arrow_back_white" app:tint="@color/white" />
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="14.0dp">
+                <TextView android:textSize="24.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/live_tv_favorites_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/live_tv_favorites_title" />
+                <TextView android:textSize="13.0sp" android:textColor="#b8c3d0" android:ellipsize="end" android:id="@id/live_tv_favorites_source" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:maxLines="1" />
+            </LinearLayout>
+        </LinearLayout>
+        <androidx.fragment.app.FragmentContainerView android:id="@id/live_tv_favorites_container" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+    </LinearLayout>
+</FrameLayout>

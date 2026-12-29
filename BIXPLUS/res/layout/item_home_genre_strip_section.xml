@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:focusable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/tv_genre" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/explore_by_genre" android:layout_marginStart="16.0dp" />
+    <TextView android:textSize="12.0sp" android:textColor="#b5b0b6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="Filtra por tu categoría favorita" android:layout_marginStart="16.0dp" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/genre_rv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" />
+</LinearLayout>

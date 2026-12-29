@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/wortise_baseline_share_24" android:id="@id/wortise_inspector_share" android:title="@string/wortise_inspector_share" app:showAsAction="ifRoom" />
+</menu>

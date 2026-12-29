@@ -1,0 +1,44 @@
+.class public final Lcom/google/android/gms/internal/ads/zzcyh;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/google/android/gms/internal/ads/zzbfg;
+
+
+# instance fields
+.field public final a:Lcom/google/android/gms/internal/ads/zzceo;
+
+
+# direct methods
+.method public constructor <init>(Lcom/google/android/gms/internal/ads/zzceo;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/google/android/gms/internal/ads/zzcyh;->a:Lcom/google/android/gms/internal/ads/zzceo;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final z(Lcom/google/android/gms/internal/ads/zzbff;)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/google/android/gms/internal/ads/zzcyh;->a:Lcom/google/android/gms/internal/ads/zzceo;
+
+    .line 2
+    .line 3
+    iget-boolean p1, p1, Lcom/google/android/gms/internal/ads/zzbff;->j:Z
+
+    .line 4
+    .line 5
+    invoke-virtual {p0, p1}, Lcom/google/android/gms/internal/ads/zzceo;->a(Z)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method

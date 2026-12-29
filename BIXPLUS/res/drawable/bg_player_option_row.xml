@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple android:color="#22ff6300"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <selector>
+            <item android:drawable="@drawable/bg_player_option_row_selected" android:state_activated="true" />
+            <item android:state_selected="true" android:drawable="@drawable/bg_player_option_row_selected" />
+            <item android:drawable="@drawable/bg_player_option_row_normal" />
+        </selector>
+    </item>
+</ripple>

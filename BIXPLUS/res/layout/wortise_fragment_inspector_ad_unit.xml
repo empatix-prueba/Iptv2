@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="13.0sp" android:textColor="@color/wortise_inspector_label" android:id="@id/adUnit" android:paddingTop="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:textIsSelectable="true" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" />
+    <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/wortise_inspector_value" android:id="@id/format" android:paddingTop="2.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="12.0dp" android:paddingEnd="12.0dp">
+        <Button android:id="@id/load" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/wortise_inspector_load" android:layout_weight="1.0" />
+        <Button android:enabled="false" android:id="@id/show" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/wortise_inspector_show" android:layout_weight="1.0" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/banner" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:minHeight="0.0dp" />
+    <View android:background="@color/wortise_inspector_section" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginTop="8.0dp" />
+    <ScrollView android:id="@id/logScroll" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="0.0dp" android:fillViewport="true" android:layout_weight="1.0">
+        <TextView android:textSize="12.0sp" android:textColor="@color/wortise_inspector_value" android:id="@id/log" android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="monospace" />
+    </ScrollView>
+</LinearLayout>

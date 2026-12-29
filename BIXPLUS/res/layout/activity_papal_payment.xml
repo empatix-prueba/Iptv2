@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/toolbar" layout="@layout/app_bar_layout" />
+    <RelativeLayout android:id="@id/main_layout" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/toolbar">
+        <TextView android:textSize="20.0dp" android:gravity="center_horizontal" android:id="@id/tv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="20.0dp" android:layout_marginRight="10.0dp" android:text="Success Status:" />
+        <TextView android:textSize="20.0dp" android:textColor="@android:color/holo_green_dark" android:gravity="center" android:id="@id/status_tv" android:background="@drawable/btn_rounded_grey_outline" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="10.0dp" android:text="Success" android:layout_below="@id/tv" android:layout_centerHorizontal="true" />
+        <Button android:textColor="@color/white" android:id="@id/finish_paymentBt" android:background="@drawable/btn_rounded_primary" android:layout_width="match_parent" android:layout_height="55.0dp" android:layout_margin="20.0dp" android:text="@string/go_back" android:drawableLeft="@null" android:layout_centerInParent="true" />
+    </RelativeLayout>
+</RelativeLayout>

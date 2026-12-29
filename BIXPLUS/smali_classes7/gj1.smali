@@ -1,0 +1,5 @@
+.class public abstract Lgj1;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lac0;

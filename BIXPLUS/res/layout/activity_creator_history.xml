@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/creator_history_root" android:background="@color/black_window" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:background="@drawable/fondo_combinado" android:layout_width="match_parent" android:layout_height="280.0dp" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/creator_history_header" android:layout_width="match_parent" android:layout_height="58.0dp" android:paddingStart="12.0dp" android:paddingEnd="16.0dp">
+        <ImageButton android:id="@id/creator_history_close" android:background="@drawable/bg_close_button" android:padding="8.0dp" android:layout_width="34.0dp" android:layout_height="34.0dp" android:src="@drawable/ic_close" android:contentDescription="@string/creator_delete_confirm_no" app:tint="#a0ffffff" />
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:id="@id/creator_history_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12.0dp" />
+    </LinearLayout>
+    <ProgressBar android:id="@id/creator_history_loading" android:visibility="gone" android:layout_width="match_parent" android:layout_height="3.0dp" android:indeterminate="true" android:layout_below="@id/creator_history_header" android:progressBackgroundTint="#1fffffff" android:indeterminateTint="@color/colorPrimary" style="?android:progressBarStyleHorizontal" />
+    <LinearLayout android:orientation="vertical" android:paddingTop="12.0dp" android:paddingBottom="14.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/creator_history_header" android:paddingStart="14.0dp" android:paddingEnd="14.0dp">
+        <LinearLayout android:orientation="vertical" android:id="@id/creator_history_notifications_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" />
+        <LinearLayout android:orientation="vertical" android:background="@drawable/bg_glass_section" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:id="@id/creator_history_state" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <TextView android:textSize="11.0sp" android:textColor="#afc6da" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/creator_history_help" />
+        </LinearLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/creator_history_recycler" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="12.0dp" android:layout_weight="1.0" android:nestedScrollingEnabled="true" />
+    </LinearLayout>
+</RelativeLayout>

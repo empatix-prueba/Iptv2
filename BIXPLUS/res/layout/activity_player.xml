@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@android:color/black" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.bixmax.global.utils.CustomPlayerView android:id="@id/customPlayerView" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <ViewStub android:id="@id/playerLivePanelStub" android:layout="@layout/view_live_tv_touch_panel" android:inflatedId="@id/live_touch_root" android:layout_width="match_parent" android:layout_height="match_parent" />
+</FrameLayout>

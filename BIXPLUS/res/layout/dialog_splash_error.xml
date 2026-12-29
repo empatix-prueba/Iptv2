@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/bg_dialog_bottom_sheet" android:paddingBottom="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <View android:layout_gravity="center_horizontal" android:background="@drawable/bg_handle_bar" android:layout_width="40.0dp" android:layout_height="4.0dp" android:layout_marginTop="12.0dp" />
+        <FrameLayout android:layout_gravity="center_horizontal" android:background="@drawable/bg_icon_circle_red" android:layout_width="64.0dp" android:layout_height="64.0dp" android:layout_marginTop="24.0dp">
+            <ImageView android:layout_gravity="center" android:layout_width="32.0dp" android:layout_height="32.0dp" app:srcCompat="@drawable/ic_shield_warning" app:tint="#ef5350" />
+        </FrameLayout>
+        <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_gravity="center_horizontal" android:id="@id/error_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="Error de conexión" />
+        <TextView android:textSize="14.0sp" android:textColor="#99ffffff" android:gravity="center" android:id="@id/error_message" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="No se pudo conectar con el servidor. Verifica tu conexión a internet e intenta de nuevo." android:lineSpacingExtra="3.0dp" android:layout_marginStart="32.0dp" android:layout_marginEnd="32.0dp" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="28.0dp" android:layout_marginStart="24.0dp" android:layout_marginEnd="24.0dp">
+            <Button android:textSize="15.0sp" android:textStyle="bold" android:textColor="#b3ffffff" android:id="@id/btn_close" android:background="@drawable/bg_button_secondary" android:layout_width="0.0dp" android:layout_height="52.0dp" android:text="Cerrar" android:layout_weight="1.0" android:textAllCaps="false" android:layout_marginEnd="8.0dp" />
+            <Button android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/btn_retry" android:background="@drawable/bg_button_primary" android:layout_width="0.0dp" android:layout_height="52.0dp" android:text="Reintentar" android:layout_weight="1.0" android:textAllCaps="false" android:layout_marginStart="8.0dp" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

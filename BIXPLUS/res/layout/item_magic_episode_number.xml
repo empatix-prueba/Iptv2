@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="64.0dp" android:layout_margin="4.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/magic_episode_number_button" android:background="@drawable/bg_slider_metadata_chip" android:layout_width="54.0dp" android:layout_height="54.0dp" />
+    <ProgressBar android:layout_gravity="center" android:id="@id/magic_episode_progress" android:visibility="gone" android:layout_width="62.0dp" android:layout_height="62.0dp" android:max="100" android:indeterminate="false" android:progressDrawable="@drawable/progress_magic_episode_ring" android:importantForAccessibility="no" style="?android:progressBarStyleHorizontal" />
+    <ImageView android:layout_gravity="end|top" android:id="@id/magic_episode_locked_icon" android:visibility="gone" android:layout_width="18.0dp" android:layout_height="18.0dp" android:layout_margin="8.0dp" android:src="@drawable/ic_lock_outline" android:contentDescription="@null" app:tint="@color/grey_20" />
+</FrameLayout>

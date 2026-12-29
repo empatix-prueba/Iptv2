@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/live_tv_mobile_root" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/live_tv_mobile_focus_sink" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="1.0dp" android:layout_height="1.0dp" android:importantForAccessibility="no" />
+    <LinearLayout android:orientation="vertical" android:id="@id/live_tv_mobile_content" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="end|center" android:orientation="horizontal" android:id="@id/live_tv_mobile_toolbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/live_deco_bar_margin_top" android:layout_marginBottom="@dimen/live_deco_bar_margin_bottom" android:minHeight="@dimen/live_deco_bar_height" android:layout_marginStart="@dimen/live_deco_gutter" android:layout_marginEnd="@dimen/live_deco_gutter">
+            <include layout="@layout/view_live_tv_provider_button" />
+            <ImageButton android:id="@id/live_tv_mobile_search_open" android:background="@drawable/bg_header_icon_button" android:padding="10.0dp" android:layout_width="@dimen/live_deco_bar_height" android:layout_height="@dimen/live_deco_bar_height" android:scaleType="fitCenter" android:contentDescription="@string/live_tv_search_open" android:layout_marginStart="8.0dp" app:srcCompat="@drawable/ic_search_white" app:tint="@android:color/white" />
+            <ImageButton android:id="@id/live_tv_mobile_favorites" android:background="@drawable/bg_header_icon_button" android:padding="10.0dp" android:layout_width="@dimen/live_deco_bar_height" android:layout_height="@dimen/live_deco_bar_height" android:scaleType="fitCenter" android:contentDescription="@string/live_tv_favorites_open" android:layout_marginStart="8.0dp" app:srcCompat="@drawable/ic_favorite_white" app:tint="@android:color/white" />
+            <ImageButton android:id="@id/live_tv_mobile_refresh" android:background="@drawable/bg_header_icon_button" android:padding="10.0dp" android:layout_width="@dimen/live_deco_bar_height" android:layout_height="@dimen/live_deco_bar_height" android:src="@drawable/ic_refresh" android:scaleType="fitCenter" android:contentDescription="@string/live_tv_native_refresh" android:layout_marginStart="8.0dp" app:tint="@android:color/white" />
+        </LinearLayout>
+        <ViewStub android:id="@id/live_tv_stage_stub" android:layout="@layout/layout_live_tv_stage" android:inflatedId="@id/live_tv_stage_block" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/live_tv_mobile_guide" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+            <com.google.android.material.appbar.AppBarLayout android:id="@id/live_tv_mobile_guide_header" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:stateListAnimator="@null" app:elevation="0.0dp">
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_scrollFlags="scroll|enterAlways|snap">
+                    <include android:visibility="gone" layout="@layout/view_live_tv_search_field" />
+                    <TextView android:textSize="11.0sp" android:textColor="@color/live_deco_text_secondary" android:id="@id/live_tv_plugin_search_notice" android:paddingTop="5.0dp" android:paddingBottom="2.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/live_deco_gutter" android:paddingEnd="@dimen/live_deco_gutter" />
+                    <com.bixmax.global.utils.NestedScrollableHost android:id="@id/live_tv_mobile_category_container" android:layout_width="match_parent" android:layout_height="@dimen/live_deco_chip_height" android:layout_marginTop="@dimen/live_deco_chip_margin_top">
+                        <androidx.recyclerview.widget.RecyclerView android:id="@id/live_tv_mobile_categories" android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never" android:paddingStart="@dimen/live_deco_gutter" android:paddingEnd="@dimen/live_deco_gutter" />
+                    </com.bixmax.global.utils.NestedScrollableHost>
+                    <include layout="@layout/view_live_tv_section_header" />
+                </LinearLayout>
+            </com.google.android.material.appbar.AppBarLayout>
+            <include layout="@layout/view_live_tv_channel_pane" />
+        </androidx.coordinatorlayout.widget.CoordinatorLayout>
+        <ProgressBar android:layout_gravity="center_horizontal" android:id="@id/live_tv_plugin_page_progress" android:padding="4.0dp" android:visibility="gone" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginTop="6.0dp" android:layout_marginBottom="6.0dp" android:indeterminate="true" android:contentDescription="@string/plugins_live_loading_more" android:importantForAccessibility="yes" android:accessibilityLiveRegion="polite" android:indeterminateTint="@color/live_deco_accent" />
+    </LinearLayout>
+</FrameLayout>

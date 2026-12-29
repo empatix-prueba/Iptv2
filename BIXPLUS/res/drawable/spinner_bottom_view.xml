@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:left="-8.0dp" android:top="-8.0dp" android:right="-8.0dp">
+        <shape>
+            <solid android:color="@color/white" />
+            <stroke android:width="2.0dp" android:color="@color/grey_60" />
+        </shape>
+    </item>
+</layer-list>

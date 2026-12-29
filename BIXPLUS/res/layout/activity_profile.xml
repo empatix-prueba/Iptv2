@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:theme="@style/AppTheme.AppBarOverlay" android:id="@id/appbar" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:background="?colorPrimary" android:layout_width="match_parent" android:layout_height="?actionBarSize" app:popupTheme="@style/AppTheme.PopupOverlay" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <RelativeLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/appbar">
+        <ProgressBar android:id="@id/progress_bar" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_xlarge" android:layout_centerInParent="true" style="?android:progressBarStyleLarge" />
+        <ScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+            <RelativeLayout android:orientation="vertical" android:padding="@dimen/spacing_xlarge" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.google.android.material.imageview.ShapeableImageView android:id="@id/user_iv" android:layout_width="130.0dp" android:layout_height="130.0dp" android:src="@drawable/ic_account_circle_black" android:scaleType="centerCrop" android:layout_centerHorizontal="true" app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.Zuper.Circle" />
+                <com.google.android.material.textfield.TextInputLayout android:id="@id/nameField" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/user_iv" android:layout_alignParentStart="true">
+                    <AutoCompleteTextView android:id="@id/name" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/full_name" android:maxLines="1" android:singleLine="true" android:inputType="text" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout android:id="@id/emailField" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/nameField">
+                    <AutoCompleteTextView android:id="@id/email" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/email" android:maxLines="1" android:singleLine="true" android:inputType="textEmailAddress" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout android:id="@id/phoneField" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/emailField">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@id/phone" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/phone_number_with_country_code" android:maxLines="1" android:singleLine="true" android:inputType="textEmailAddress" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <EditText android:id="@id/gender_spinner" android:background="@drawable/gender_spinner_outline" android:focusable="false" android:layout_width="160.0dp" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/male" android:layout_below="@id/phoneField" android:drawableEnd="@drawable/ic_arrow_drop_down_white_24dp" android:paddingStart="@dimen/spacing_middle" android:paddingEnd="@dimen/spacing_middle" />
+                <com.google.android.material.textfield.TextInputLayout android:id="@id/passwordField" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/gender_spinner">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@id/password" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="New Password(Optional)" android:maxLines="1" android:singleLine="true" android:inputType="textPassword" android:textAlignment="viewStart" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout android:id="@id/currentPasswordField" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/passwordField">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@id/currentPassword" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Current Password" android:maxLines="1" android:singleLine="true" android:inputType="textPassword" android:textAlignment="viewStart" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <Button android:textColor="@android:color/white" android:id="@id/setPasswordBtn" android:visibility="gone" android:layout_width="match_parent" android:layout_height="60.0dp" android:layout_marginTop="@dimen/spacing_large" android:text="Set Password" android:layout_below="@id/gender_spinner" android:textAllCaps="true" android:backgroundTint="@color/colorPrimary" />
+                <Button android:textColor="@android:color/white" android:id="@id/signup" android:layout_width="match_parent" android:layout_height="60.0dp" android:layout_marginTop="@dimen/spacing_large" android:text="@string/save" android:layout_below="@id/currentPasswordField" android:textAllCaps="true" android:backgroundTint="@color/colorPrimary" />
+                <TextView android:textSize="12.0sp" android:gravity="center" android:id="@id/textField" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="60.0dp" android:text="@string/deactive_account_text" android:layout_below="@id/signup" />
+                <Button android:textColor="@android:color/white" android:id="@id/deactive_bt" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="@string/deactivate_account" android:layout_below="@id/textField" android:textAllCaps="true" android:backgroundTint="@color/red_600" />
+            </RelativeLayout>
+        </ScrollView>
+    </RelativeLayout>
+</RelativeLayout>

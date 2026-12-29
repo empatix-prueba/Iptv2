@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="50.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/header" android:background="@color/black_window" android:paddingTop="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="16.0dp" android:paddingEnd="16.0dp">
+        <TextView android:textSize="28.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Membresía" />
+        <TextView android:textSize="12.0sp" android:textColor="#b5b0b6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="Gestiona tu plan y beneficios" />
+        <com.google.android.material.tabs.TabLayout android:id="@id/tablayout" android:background="@color/black_window" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" app:tabIndicatorColor="@color/colorPrimary" app:tabIndicatorHeight="3.0dp" app:tabSelectedTextColor="@color/white" app:tabTextColor="#818181" />
+    </LinearLayout>
+    <androidx.viewpager.widget.ViewPager android:id="@id/viewpager" android:layout_width="match_parent" android:layout_height="match_parent" />
+</LinearLayout>

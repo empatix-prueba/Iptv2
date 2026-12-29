@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ProgressBar android:layout_gravity="center" android:id="@id/progressCarga" android:layout_width="wrap_content" android:layout_height="wrap_content" android:indeterminate="true" android:indeterminateDrawable="@drawable/progress_bg" />
+    <RelativeLayout android:id="@id/cargaContenido" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/swipe_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+            <androidx.core.widget.NestedScrollView android:id="@id/scrollView" android:paddingBottom="28.0dp" android:focusable="true" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <ImageView android:id="@id/anime_hero_backdrop" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:alpha="0.7" android:importantForAccessibility="no" />
+                        <View android:id="@id/anime_hero_backdrop_scrim" android:background="@drawable/gradient_black_transparent" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="no" />
+                        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                                <ImageView android:id="@id/fondo" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/fondo_combinado" android:scaleType="centerCrop" />
+                                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="15.0dp">
+                                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/fullScreenBar" android:paddingTop="10.0dp" android:paddingBottom="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="20.0dp" android:paddingEnd="20.0dp">
+                                        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                                            <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="#fff0e8" android:id="@id/adult_home_badge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/adult_mode_header_badge" android:alpha="0.92" android:textAllCaps="true" android:letterSpacing="0.12" />
+                                            <ImageView android:id="@id/logo" android:visibility="visible" android:layout_width="120.0dp" android:layout_height="56.0dp" android:layout_marginTop="6.0dp" android:src="@drawable/logo_new" android:scaleType="centerInside" />
+                                            <TextView android:textSize="13.0sp" android:textColor="#d7d2d7" android:id="@id/adult_home_caption" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/adult_mode_header_caption" />
+                                        </LinearLayout>
+                                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/bg_slider_rating_chip" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="14.0dp" android:paddingEnd="10.0dp">
+                                            <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="#17130c" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="+18" />
+                                            <androidx.appcompat.widget.SwitchCompat android:id="@id/switchAction" android:padding="0.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:layout_marginStart="8.0dp" android:showText="false" />
+                                        </LinearLayout>
+                                    </LinearLayout>
+                                    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="15.0dp" android:layout_marginEnd="15.0dp">
+                                        <EditText android:textSize="14.0sp" android:textColor="@color/white" android:textColorHint="@color/white" android:id="@id/buscar" android:background="@drawable/bg_slider_metadata_chip" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_marginTop="18.0dp" android:hint="@string/adult_mode_search_hint" android:singleLine="true" android:drawablePadding="10.0dp" android:inputType="text" android:imeOptions="actionSearch" android:drawableStart="@null" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" android:drawableTint="@color/white" />
+                                    </LinearLayout>
+                                </LinearLayout>
+                            </FrameLayout>
+                            <LinearLayout android:orientation="vertical" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="5.0dp" android:paddingEnd="5.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp">
+                                <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/adult_home_popular_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/adult_mode_popular_title" />
+                                <TextView android:textSize="12.0sp" android:textColor="#b5b0b6" android:id="@id/adult_home_popular_subtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/adult_mode_popular_subtitle" />
+                                <androidx.cardview.widget.CardView android:id="@id/adult_legacy_slider_card" android:layout_width="match_parent" android:layout_height="250.0dp" android:layout_marginTop="18.0dp" app:cardBackgroundColor="#0b0b0c" app:cardCornerRadius="15.0dp" app:cardElevation="0.0dp">
+                                    <androidx.viewpager.widget.ViewPager android:id="@id/viewPager" android:layout_width="match_parent" android:layout_height="match_parent" android:contentDescription="carrusel contenido destacado" />
+                                </androidx.cardview.widget.CardView>
+                                <LinearLayout android:orientation="vertical" android:id="@id/anime_hero_section" android:visibility="gone" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+                                    <androidx.constraintlayout.widget.ConstraintLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content">
+                                        <androidx.viewpager2.widget.ViewPager2 android:id="@id/anime_hero_pager" android:clipChildren="false" android:clipToPadding="false" android:layout_width="0.0dp" android:layout_height="0.0dp" android:contentDescription="@string/anime_carousel_description" app:layout_constraintDimensionRatio="H,1:1" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                                    </androidx.constraintlayout.widget.ConstraintLayout>
+                                    <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:id="@id/anime_hero_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dp" android:maxLines="2" />
+                                    <me.relex.circleindicator.CircleIndicator3 android:gravity="center" android:id="@id/anime_hero_indicator" android:layout_width="match_parent" android:layout_height="24.0dp" android:layout_marginTop="10.0dp" android:importantForAccessibility="yes" app:ci_drawable="@drawable/coloraccent_radius_square" app:ci_drawable_unselected="@drawable/grey_radius_square" app:ci_height="5.0dp" app:ci_margin="4.0dp" app:ci_width="5.0dp" />
+                                </LinearLayout>
+                                <me.relex.circleindicator.CircleIndicator android:gravity="center" android:id="@id/indicator" android:layout_width="match_parent" android:layout_height="24.0dp" android:layout_marginTop="12.0dp" app:ci_drawable="@drawable/coloraccent_radius_square" app:ci_drawable_unselected="@drawable/grey_radius_square" app:ci_height="3.0dp" app:ci_width="10.0dp" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </FrameLayout>
+                    <androidx.fragment.app.FragmentContainerView android:id="@id/adult_live_tv_home_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" />
+                    <LinearLayout android:orientation="vertical" android:id="@id/adult_continue_section" android:paddingBottom="10.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18.0dp" android:paddingStart="5.0dp" android:paddingEnd="5.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/adult_mode_continue_title" />
+                        <TextView android:textSize="12.0sp" android:textColor="#b5b0b6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/adult_mode_continue_subtitle" />
+                        <androidx.recyclerview.widget.RecyclerView android:id="@id/adult_continue_rv" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:id="@id/genre_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginBottom="15.0dp" android:paddingStart="5.0dp" android:paddingEnd="5.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/tv_genre" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/explore_by_genre" />
+                        <TextView android:textSize="12.0sp" android:textColor="#b5b0b6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/adult_mode_genre_subtitle" />
+                        <androidx.recyclerview.widget.RecyclerView android:id="@id/genre_rv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dp" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:paddingBottom="18.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:paddingStart="5.0dp" android:paddingEnd="5.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp">
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                                <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/adult_mode_latest_title" />
+                                <TextView android:textSize="12.0sp" android:textColor="#b5b0b6" android:id="@id/adult_home_latest_subtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/adult_mode_latest_subtitle" />
+                            </LinearLayout>
+                            <Button android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/btn_more_movie" android:background="@drawable/bg_slider_metadata_chip" android:layout_width="wrap_content" android:layout_height="36.0dp" android:minWidth="0.0dp" android:text="@string/more" android:textAllCaps="false" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" style="@style/Widget.AppCompat.Button.Borderless" />
+                        </LinearLayout>
+                        <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:paddingStart="5.0dp" android:paddingEnd="5.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp">
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                                <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/adult_home_best_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/adult_mode_best_title" />
+                                <TextView android:textSize="12.0sp" android:textColor="#b5b0b6" android:id="@id/adult_home_best_subtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/adult_mode_best_subtitle" />
+                            </LinearLayout>
+                            <Button android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/btn_more_best" android:background="@drawable/bg_slider_metadata_chip" android:layout_width="wrap_content" android:layout_height="36.0dp" android:minWidth="0.0dp" android:text="@string/more" android:textAllCaps="false" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" style="@style/Widget.AppCompat.Button.Borderless" />
+                        </LinearLayout>
+                        <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerViewBest" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" />
+                    </LinearLayout>
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView_by_genre" android:paddingBottom="8.0dp" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginBottom="72.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" />
+                </LinearLayout>
+            </androidx.core.widget.NestedScrollView>
+        </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+        <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/coordinator_lyt" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+            <include android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/view_empty_state_panel" />
+        </androidx.coordinatorlayout.widget.CoordinatorLayout>
+    </RelativeLayout>
+</FrameLayout>

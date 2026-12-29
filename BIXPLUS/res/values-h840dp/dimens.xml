@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="live_deco_bar_height">44.0dp</dimen>
+    <dimen name="live_deco_bar_margin_bottom">12.0dp</dimen>
+    <dimen name="live_deco_bar_margin_top">14.0dp</dimen>
+    <dimen name="live_deco_chip_height">34.0dp</dimen>
+    <dimen name="live_deco_chip_margin_top">10.0dp</dimen>
+    <dimen name="live_deco_logo_height">40.0dp</dimen>
+    <dimen name="live_deco_logo_width">56.0dp</dimen>
+    <dimen name="live_deco_row_height">64.0dp</dimen>
+    <dimen name="live_deco_section_height">30.0dp</dimen>
+    <dimen name="live_deco_section_margin_top">4.0dp</dimen>
+    <dimen name="live_deco_stage_logo_height">60.0dp</dimen>
+    <dimen name="live_deco_stage_logo_width">96.0dp</dimen>
+    <dimen name="live_deco_stage_progress">32.0dp</dimen>
+    <dimen name="live_deco_stage_progress_margin">12.0dp</dimen>
+    <dimen name="live_deco_stage_resume">52.0dp</dimen>
+    <dimen name="live_deco_toolbar_height">40.0dp</dimen>
+    <dimen name="live_deco_toolbar_margin_top">10.0dp</dimen>
+    <dimen name="live_section_header_pad_bottom">8.0dp</dimen>
+    <dimen name="live_section_header_pad_top">12.0dp</dimen>
+    <dimen name="live_section_icon">44.0dp</dimen>
+    <dimen name="live_section_title">24.0sp</dimen>
+</resources>

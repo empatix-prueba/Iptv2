@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/content_root" android:background="@drawable/fondo_combinado" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:id="@id/todo" android:paddingTop="12.0dp" android:paddingBottom="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="20.0dp" android:paddingEnd="20.0dp">
+            <ImageButton android:id="@id/back" android:background="@drawable/bg_header_icon_button" android:padding="10.0dp" android:layout_width="42.0dp" android:layout_height="42.0dp" android:src="@null" android:layout_centerVertical="true" />
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/adult_item_header_labels" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="#ffd7ca" android:id="@id/adult_item_badge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/adult_mode_header_badge" android:alpha="0.9" android:textAllCaps="true" android:letterSpacing="0.14" />
+                <TextView android:textSize="24.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:text="Favoritos" />
+            </LinearLayout>
+        </RelativeLayout>
+        <include android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/todo" layout="@layout/content_item_show" />
+    </RelativeLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

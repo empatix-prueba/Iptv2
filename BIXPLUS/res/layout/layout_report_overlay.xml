@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#f00d0d0d" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/bg_glass_section" android:paddingTop="26.0dp" android:paddingBottom="22.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="420.0dp" android:minWidth="300.0dp" android:layout_centerInParent="true" android:paddingStart="24.0dp" android:paddingEnd="24.0dp" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp">
+        <FrameLayout android:background="@drawable/bg_reflective_accent_icon" android:layout_width="60.0dp" android:layout_height="60.0dp">
+            <ImageView android:layout_gravity="center" android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/ic_warning_white_24dp" app:tint="@color/white" />
+        </FrameLayout>
+        <TextView android:textSize="19.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/report_title" />
+        <TextView android:textSize="13.0sp" android:textColor="#afc3d9" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/report_body" />
+        <Button android:textSize="14.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:id="@id/btn_report_retry" android:background="@drawable/bg_player_action_accent" android:layout_width="match_parent" android:layout_height="46.0dp" android:layout_marginTop="18.0dp" android:text="@string/report_retry_cta" android:textAllCaps="false" />
+        <Button android:textSize="13.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:id="@id/btn_report_telegram" android:background="@drawable/bg_player_action" android:layout_width="match_parent" android:layout_height="44.0dp" android:layout_marginTop="8.0dp" android:text="@string/report_telegram_cta" android:textAllCaps="false" />
+        <Button android:textSize="13.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:id="@id/btn_report_back" android:background="@drawable/bg_player_action" android:layout_width="match_parent" android:layout_height="42.0dp" android:layout_marginTop="8.0dp" android:text="@string/report_back_cta" android:textAllCaps="false" />
+    </LinearLayout>
+</RelativeLayout>

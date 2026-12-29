@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/fragment_container" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.google.android.material.bottomnavigation.BottomNavigationView android:id="@id/bottomify_nav" android:background="#cc121212" android:visibility="gone" android:layout_width="match_parent" android:layout_height="60.0dp" android:layout_marginBottom="10.0dp" android:layout_alignParentBottom="true" android:layout_marginStart="30.0dp" android:layout_marginEnd="30.0dp" app:itemIconTint="@drawable/bottomnavcoloricon" app:itemTextColor="#fa8116" app:labelVisibilityMode="unlabeled" app:menu="@menu/menu_bottom_navigation" />
+    <com.google.android.material.bottomnavigation.BottomNavigationView android:id="@id/bottomify_nav_2" android:background="#cc121212" android:visibility="gone" android:layout_width="match_parent" android:layout_height="60.0dp" android:layout_marginBottom="10.0dp" android:layout_alignParentBottom="true" android:layout_marginStart="30.0dp" android:layout_marginEnd="30.0dp" app:itemIconTint="@drawable/bottomnavcoloricon" app:itemTextColor="#fa8116" app:labelVisibilityMode="unlabeled" app:menu="@menu/menu_bottom_navigation_2" />
+</RelativeLayout>

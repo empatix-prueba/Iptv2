@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:theme="@style/AppTheme.AppBarOverlay" android:id="@id/appBar" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:background="?colorPrimary" android:layout_width="match_parent" android:layout_height="?actionBarSize" app:popupTheme="@style/AppTheme.PopupOverlay" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ProgressBar android:id="@id/code_progress" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentStart="true">
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textAppearance="@style/TextAppearance.Title" android:textColor="@color/colorPrimary" android:padding="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/notifications" android:textAlignment="viewStart" />
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="15.0dp">
+                        <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Title" android:textSize="17.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/push_notification" android:textAlignment="viewStart" android:layout_toStartOf="@id/notify_switch" android:layout_alignParentStart="true" />
+                        <androidx.appcompat.widget.SwitchCompat android:id="@id/notify_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true" />
+                    </RelativeLayout>
+                </LinearLayout>
+                <View style="@style/Divider" />
+                <TextView android:textAppearance="@style/TextAppearance.Title" android:textColor="@color/colorPrimary" android:padding="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/others" android:textAlignment="viewStart" />
+                <LinearLayout android:orientation="vertical" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10.0dp">
+                    <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Title" android:textSize="15.0sp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/contact_us" android:textAlignment="viewStart" />
+                    <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Small" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/contact_email" android:textAlignment="viewStart" />
+                </LinearLayout>
+                <View style="@style/Divider" />
+                <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10.0dp">
+                    <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Title" android:textSize="15.0sp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/copyright" android:textAlignment="viewStart" />
+                    <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Small" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/copyright_text" android:textAlignment="viewStart" />
+                </LinearLayout>
+                <View style="@style/Divider" />
+                <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10.0dp">
+                    <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Title" android:textSize="15.0sp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Version" android:textAlignment="viewStart" />
+                    <TextView android:textSize="13.0sp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/app_version" android:textAlignment="viewStart" />
+                </LinearLayout>
+                <View style="@style/Divider" />
+                <LinearLayout android:orientation="vertical" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10.0dp">
+                    <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Title" android:textSize="15.0sp" android:id="@id/tv_term" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Terms &amp; Polices" android:textAlignment="viewStart" />
+                </LinearLayout>
+                <View style="@style/Divider" />
+                <LinearLayout android:orientation="vertical" android:id="@id/share_layout" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10.0dp" android:paddingStart="6.0dp">
+                    <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Title" android:textSize="15.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/share_this_app" android:textAlignment="viewStart" />
+                </LinearLayout>
+                <View style="@style/Divider" />
+                <View style="@style/Divider" />
+            </LinearLayout>
+        </RelativeLayout>
+    </ScrollView>
+</LinearLayout>

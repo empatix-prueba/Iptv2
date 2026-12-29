@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/grey_40" />
+                    <corners android:radius="6000.0dp" android:topLeftRadius="10.0dp" android:topRightRadius="10.0dp" android:bottomLeftRadius="10000.0dp" android:bottomRightRadius="10000.0dp" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item android:state_selected="true">
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/grey_40" />
+                    <corners android:radius="60.0dp" android:topLeftRadius="10.0dp" android:topRightRadius="10.0dp" android:bottomLeftRadius="10.0dp" android:bottomRightRadius="10.0dp" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item android:state_focused="true">
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/grey_40" />
+                    <corners android:radius="600.0dp" android:topLeftRadius="10.0dp" android:topRightRadius="10.0dp" android:bottomLeftRadius="30.0dp" android:bottomRightRadius="1000.0dp" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item>
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <stroke android:width="1.0dp" android:color="@color/grey_40" />
+                    <corners android:radius="60.0dp" android:topLeftRadius="10000.0dp" android:topRightRadius="10000.0dp" android:bottomLeftRadius="10000.0dp" android:bottomRightRadius="10000.0dp" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

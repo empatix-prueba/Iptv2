@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="end" android:id="@id/close_iv" android:background="?selectableItemBackgroundBorderless" android:padding="15.0dp" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_close_black_24dp" />
+        <TextView android:textSize="16.0sp" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="@string/buy_any_subscription_below_and_enjoy_oxoo_prime" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <ImageView android:id="@id/tv" android:background="@drawable/circle_primary" android:padding="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_monitor" app:tint="@color/white" />
+                <TextView android:textSize="13.0sp" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:text="@string/all_tv_channels" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <ImageView android:background="@drawable/circle_primary" android:padding="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_video_player" />
+                <TextView android:textSize="13.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:text="All TV Series" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <ImageView android:background="@drawable/circle_primary" android:padding="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_film" app:tint="@color/white" />
+                <TextView android:textSize="13.0sp" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:text="All Movies" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <ImageView android:background="@drawable/circle_primary" android:padding="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_camera" app:tint="@color/white" />
+                <TextView android:textSize="13.0sp" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:text="Kids Videos" app:tint="@color/white" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/pacakge_rv" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="20.0dp" />
+    </androidx.core.widget.NestedScrollView>
+    <TextView android:textSize="18.0sp" android:id="@id/no_tv" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/no_data_found" android:layout_centerInParent="true" />
+    <ProgressBar android:id="@id/progress_bar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+</LinearLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/black_window" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/fondo" android:layout_width="match_parent" android:layout_height="260.0dp" android:src="@drawable/fondo_combinado" android:scaleType="centerCrop" android:layout_alignParentTop="true" />
+    <LinearLayout android:orientation="vertical" android:id="@id/fullScreenBar" android:paddingTop="12.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="20.0dp" android:paddingEnd="20.0dp">
+        <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="#fff0e8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/adult_mode_favorites_badge" android:alpha="0.88" android:textAllCaps="true" android:letterSpacing="0.12" />
+        <TextView android:textSize="28.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/adult_favorites_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/adult_mode_favorites_title" />
+        <TextView android:textSize="13.0sp" android:textColor="#b5b0b6" android:id="@id/adult_favorites_subtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/adult_mode_favorites_subtitle" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView" android:paddingTop="12.0dp" android:paddingBottom="96.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/fullScreenBar" android:paddingStart="10.0dp" android:paddingEnd="10.0dp" />
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/coordinator_lyt" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/view_empty_state_panel" />
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</RelativeLayout>

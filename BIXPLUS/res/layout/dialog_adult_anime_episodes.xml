@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_details_info_card" android:paddingTop="20.0dp" android:paddingBottom="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="20.0dp" android:paddingEnd="20.0dp">
+        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/adult_anime_episodes" android:layout_weight="1.0" />
+        <ImageButton android:id="@id/adult_anime_episodes_close" android:background="@drawable/bg_details_back_circle" android:padding="12.0dp" android:layout_width="44.0dp" android:layout_height="44.0dp" android:src="@drawable/ic_close" android:contentDescription="@string/in_app_message_close" app:tint="@color/white" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/adult_anime_dialog_episode_list" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:paddingStart="20.0dp" android:paddingEnd="20.0dp" />
+</LinearLayout>

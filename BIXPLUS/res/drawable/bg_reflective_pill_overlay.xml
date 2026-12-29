@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/bg_reflection_pill_accent" android:left="3.0dp" android:top="1.0dp" android:right="3.0dp" android:bottom="13.0dp" />
+</layer-list>

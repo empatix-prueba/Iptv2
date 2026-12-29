@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="LiveSectionTabs">
+        <item name="android:background">@android:color/transparent</item>
+        <item name="tabBackground">@android:color/transparent</item>
+        <item name="tabGravity">start</item>
+        <item name="tabIndicator">@drawable/bg_live_tv_mobile_top_tab_selected</item>
+        <item name="tabIndicatorAnimationMode">elastic</item>
+        <item name="tabIndicatorColor">@android:color/transparent</item>
+        <item name="tabIndicatorFullWidth">true</item>
+        <item name="tabIndicatorGravity">stretch</item>
+        <item name="tabMinWidth">200.0dp</item>
+        <item name="tabMode">scrollable</item>
+        <item name="tabPaddingEnd">16.0dp</item>
+        <item name="tabPaddingStart">16.0dp</item>
+        <item name="tabRippleColor">@android:color/transparent</item>
+        <item name="tabSelectedTextColor">#17130c</item>
+        <item name="tabTextAppearance">@style/LiveSectionTabText</item>
+        <item name="tabTextColor">#e7ecf2</item>
+        <item name="tabUnboundedRipple">false</item>
+    </style>
+</resources>

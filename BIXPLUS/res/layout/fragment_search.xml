@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/gradient_gris_semi" android:layout_width="match_parent" android:layout_height="match_parent" android:backgroundTint="@color/gris_oscuro_status_bar"
+  xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="18.0sp" android:textColor="@color/white" android:id="@id/title_tv" android:padding="10.0dp" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Busca el contenido que deseas ver" android:layout_below="@id/contenedorBuscar" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/contenedorBuscar" android:background="@color/gris_oscuro_status_bar" android:paddingTop="15.0dp" android:paddingBottom="30.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <EditText android:textColor="@color/white" android:textColorHint="#f6f6f6" android:id="@id/busqueda" android:background="@drawable/gradient_gris_semi" android:focusableInTouchMode="true" android:layout_width="0.0dp" android:layout_height="40.0dp" android:hint="@string/search_input_hint" android:layout_weight="1.0" android:inputType="text" android:paddingEnd="10.0dp" android:layout_marginStart="10.0dp" />
+        <ImageButton android:id="@id/exit" android:background="@drawable/gris_semi_redondo_oscuro" android:focusable="true" android:clickable="true" android:layout_width="40.0dp" android:layout_height="40.0dp" android:foreground="?selectableItemBackground" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" app:srcCompat="@drawable/ic_close" />
+    </LinearLayout>
+    <androidx.core.widget.NestedScrollView android:id="@id/scrollList" android:paddingBottom="10.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="0.0dp" android:fillViewport="true" android:layout_weight="1.0" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:id="@id/search_results_content" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:id="@id/events_section" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp">
+                <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:id="@id/events_section_title" android:paddingTop="8.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/search_results_events_section_title" android:paddingStart="20.0dp" android:paddingEnd="20.0dp" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/events_rv" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="20.0dp" android:paddingEnd="10.0dp" android:nestedScrollingEnabled="false" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/movie_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp">
+                <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:id="@id/movie_section_title" android:paddingTop="8.0dp" android:paddingBottom="10.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="20.0dp" android:paddingEnd="20.0dp" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/movie_rv" android:layout_width="match_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" />
+            </LinearLayout>
+            <ProgressBar android:id="@id/item_progress_bar" android:padding="5.0dp" android:visibility="gone" android:layout_width="30.0dp" android:layout_height="30.0dp" android:elevation="5.0dp" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

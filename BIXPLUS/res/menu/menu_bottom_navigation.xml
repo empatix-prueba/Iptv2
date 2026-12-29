@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/ic_home" android:id="@id/navigation_home" android:title="@string/home" />
+    <item android:icon="@drawable/ic_descubrir" android:id="@id/navigation_movie" android:title="Descubrir" />
+    <item android:icon="@drawable/ic_favorito" android:id="@id/navigation_webview" android:title="Favorito" />
+    <item android:icon="@drawable/ic_round_shopping_bag_24" android:id="@id/descargas" android:title="VIP" />
+    <item android:icon="@drawable/ic_settings" android:id="@id/navigation_fav" android:title="Más" />
+</menu>

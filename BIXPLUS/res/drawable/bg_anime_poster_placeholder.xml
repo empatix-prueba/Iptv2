@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <size android:height="300.0dp" android:width="200.0dp" />
+            <solid android:color="#171a20" />
+        </shape>
+    </item>
+    <item android:gravity="center" android:height="28.0dp" android:width="28.0dp" android:drawable="@drawable/outline_local_movies_24" />
+</layer-list>

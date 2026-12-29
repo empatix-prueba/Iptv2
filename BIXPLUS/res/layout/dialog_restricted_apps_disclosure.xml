@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="#a6000000" android:paddingTop="24.0dp" android:paddingBottom="16.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="16.0dp" android:paddingEnd="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:background="@drawable/bg_terms_sheet_surface" android:paddingTop="14.0dp" android:paddingBottom="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="20.0dp" android:paddingEnd="20.0dp">
+        <View android:layout_gravity="center_horizontal" android:background="@drawable/bg_handle_bar" android:layout_width="44.0dp" android:layout_height="5.0dp" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dp">
+            <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="#fff0e8" android:background="@drawable/bg_terms_badge" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/restricted_apps_dialog_badge" android:textAllCaps="true" android:paddingStart="12.0dp" android:paddingEnd="12.0dp" />
+            <View android:layout_width="0.0dp" android:layout_height="1.0dp" android:layout_weight="1.0" />
+            <ImageButton android:id="@id/bt_close" android:background="@drawable/bg_terms_icon_button" android:padding="10.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:scaleType="centerInside" android:contentDescription="@string/restricted_apps_dialog_close" app:srcCompat="@drawable/ic_close" app:tint="@color/white" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+            <FrameLayout android:background="@drawable/bg_terms_icon_glow" android:layout_width="56.0dp" android:layout_height="56.0dp">
+                <ImageView android:layout_gravity="center" android:layout_width="28.0dp" android:layout_height="28.0dp" app:srcCompat="@drawable/ic_shield_warning" app:tint="@color/colorPrimary" />
+            </FrameLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="14.0dp">
+                <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/restricted_apps_dialog_title" />
+                <TextView android:textSize="13.0sp" android:textColor="#b5bcca" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/restricted_apps_dialog_subtitle" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:background="@drawable/bg_terms_notice_card" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18.0dp">
+            <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="#ffd7c3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/restricted_apps_dialog_reason_title" />
+            <TextView android:textSize="14.0sp" android:textColor="#d7dee8" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/restricted_apps_dialog_reason_body" android:lineSpacingExtra="3.0dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:background="@drawable/bg_terms_content_card" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp">
+            <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="#fff0e8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/restricted_apps_dialog_privacy_title" />
+            <TextView android:textSize="14.0sp" android:textColor="#d0d7e2" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/restricted_apps_dialog_privacy_body" android:lineSpacingExtra="3.0dp" />
+            <TextView android:textSize="13.0sp" android:textColor="#aeb9c7" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="@string/restricted_apps_dialog_requirement" android:lineSpacingExtra="3.0dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18.0dp">
+            <Button android:textSize="15.0sp" android:textStyle="bold" android:textColor="#e3e8ef" android:id="@id/bt_decline" android:background="@drawable/bg_terms_secondary_action" android:layout_width="0.0dp" android:layout_height="52.0dp" android:text="@string/restricted_apps_dialog_decline" android:layout_weight="1.0" android:textAllCaps="false" android:layout_marginEnd="8.0dp" />
+            <Button android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/bt_accept" android:background="@drawable/bg_terms_primary_action" android:layout_width="0.0dp" android:layout_height="52.0dp" android:text="@string/restricted_apps_dialog_accept" android:layout_weight="1.0" android:textAllCaps="false" android:layout_marginStart="8.0dp" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

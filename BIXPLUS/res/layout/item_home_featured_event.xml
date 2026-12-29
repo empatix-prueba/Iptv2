@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_sports_event_card" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="5.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/event_league_logo" android:visibility="gone" android:layout_width="35.0dp" android:layout_height="35.0dp" android:scaleType="centerInside" android:adjustViewBounds="true" android:contentDescription="@string/deportes" />
+        <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/grey_40" android:ellipsize="end" android:id="@id/home_featured_league" android:layout_width="0.0dp" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" android:layout_marginStart="10.0dp" />
+        <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/home_featured_time" android:background="@drawable/bg_slider_metadata_chip" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="11.0dp" android:paddingEnd="11.0dp" android:layout_marginEnd="10.0dp" />
+        <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:id="@id/event_featured_badge" android:background="@drawable/bg_sports_logo_container" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:foreground="@drawable/bg_reflective_pill_overlay" android:text="@string/featured_badge_default" android:paddingStart="11.0dp" android:paddingEnd="11.0dp" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageView android:id="@id/team_home_logo" android:layout_width="42.0dp" android:layout_height="42.0dp" android:src="@drawable/football_club" />
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/white" android:ellipsize="end" android:id="@id/team_home_name" android:layout_width="0.0dp" android:layout_height="wrap_content" android:maxLines="2" android:layout_weight="1.0" android:layout_marginStart="10.0dp" />
+        </LinearLayout>
+        <ImageView android:layout_width="34.0dp" android:layout_height="34.0dp" android:src="@drawable/versus" android:layout_marginStart="8.0dp" android:layout_marginEnd="8.0dp" />
+        <LinearLayout android:gravity="end|center" android:orientation="horizontal" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/white" android:ellipsize="end" android:gravity="end" android:id="@id/team_away_name" android:layout_width="0.0dp" android:layout_height="wrap_content" android:maxLines="2" android:layout_weight="1.0" android:layout_marginEnd="10.0dp" />
+            <ImageView android:id="@id/team_away_logo" android:layout_width="42.0dp" android:layout_height="42.0dp" android:src="@drawable/football_club" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dp">
+        <TextView android:textSize="12.0sp" android:textColor="@color/grey_40" android:id="@id/home_featured_note" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:id="@id/home_featured_counter" android:background="@drawable/bg_slider_metadata_chip" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="12.0dp" android:paddingEnd="12.0dp" android:layout_marginStart="12.0dp" />
+    </LinearLayout>
+</LinearLayout>

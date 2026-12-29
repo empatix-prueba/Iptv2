@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@android:id/background">
+        <shape android:shape="rectangle">
+            <corners android:radius="999.0dp" />
+            <solid android:color="#a6000000" />
+            <stroke android:width="1.0dp" android:color="#45ffffff" />
+        </shape>
+    </item>
+    <item android:id="@android:id/progress">
+        <clip android:gravity="start" android:drawable="@drawable/bg_watch_now_progress_active" android:clipOrientation="horizontal" />
+    </item>
+</layer-list>

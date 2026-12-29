@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/bg_dialog_bottom_sheet" android:paddingBottom="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <View android:layout_gravity="center_horizontal" android:background="@drawable/bg_handle_bar" android:layout_width="40.0dp" android:layout_height="4.0dp" android:layout_marginTop="12.0dp" />
+        <ImageButton android:layout_gravity="end" android:id="@id/bt_close" android:background="@drawable/bg_player_next_prompt_close" android:padding="8.0dp" android:layout_width="36.0dp" android:layout_height="36.0dp" android:layout_marginTop="8.0dp" android:scaleType="centerInside" android:layout_marginEnd="16.0dp" app:srcCompat="@drawable/ic_close" app:tint="@color/white" />
+        <FrameLayout android:layout_gravity="center_horizontal" android:background="@drawable/bg_reflective_accent_icon" android:layout_width="64.0dp" android:layout_height="64.0dp">
+            <ImageView android:layout_gravity="center" android:layout_width="32.0dp" android:layout_height="32.0dp" app:srcCompat="@drawable/ic_warning_white_24dp" app:tint="@color/white" />
+        </FrameLayout>
+        <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="Advertencia" />
+        <TextView android:textSize="14.0sp" android:textColor="#99ffffff" android:gravity="center" android:id="@id/snifertext" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:lineSpacingExtra="3.0dp" android:layout_marginStart="32.0dp" android:layout_marginEnd="32.0dp" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="28.0dp" android:layout_marginStart="24.0dp" android:layout_marginEnd="24.0dp">
+            <Button android:textSize="15.0sp" android:textStyle="bold" android:textColor="#b3ffffff" android:id="@id/bt_decline" android:background="@drawable/bg_player_action" android:layout_width="0.0dp" android:layout_height="52.0dp" android:text="Cancelar" android:layout_weight="1.0" android:textAllCaps="false" android:layout_marginEnd="8.0dp" />
+            <Button android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/aceptar" android:background="@drawable/bg_player_action_accent" android:layout_width="0.0dp" android:layout_height="52.0dp" android:text="Aceptar" android:layout_weight="1.0" android:textAllCaps="false" android:layout_marginStart="8.0dp" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

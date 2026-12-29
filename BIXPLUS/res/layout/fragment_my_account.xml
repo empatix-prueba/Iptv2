@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_gradient_soft" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="25.0sp" android:textColor="@color/white" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="80.0dp" android:text="@string/signed_in_as" />
+    <LinearLayout android:gravity="left" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="50.0dp" android:weightSum="2.0">
+        <LinearLayout android:gravity="right" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_marginRight="20.0dp" android:layout_weight="1.0">
+            <TextView android:textSize="20.0sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/user_name" />
+            <TextView android:textSize="20.0sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/emailTv" android:maxLines="1" android:singleLine="true" />
+            <TextView android:textSize="20.0sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/active_plan" android:maxLines="1" />
+            <TextView android:textSize="20.0sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/expire_date" />
+        </LinearLayout>
+        <LinearLayout android:gravity="left" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_marginLeft="20.0dp" android:layout_weight="1.0">
+            <TextView android:textSize="20.0sp" android:textColor="@color/white" android:id="@id/userNameTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" />
+            <TextView android:textSize="20.0sp" android:textColor="@color/white" android:id="@id/userEmailTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" />
+            <TextView android:textSize="20.0sp" android:textColor="@color/white" android:id="@id/activePlanTv" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="20.0sp" android:textColor="@color/white" android:id="@id/expireDateTv" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+    <Button android:layout_gravity="center" android:id="@id/sign_out_button" android:background="@drawable/button_focus" android:layout_width="300.0dp" android:layout_height="wrap_content" android:text="@string/signout" android:textAllCaps="false" />
+</LinearLayout>

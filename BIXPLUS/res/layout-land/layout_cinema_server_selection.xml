@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/bg_dialog_bottom_sheet" android:layout_width="match_parent" android:layout_height="match_parent">
+        <View android:layout_gravity="center_horizontal" android:background="@drawable/bg_handle_bar" android:layout_width="40.0dp" android:layout_height="4.0dp" android:layout_marginTop="8.0dp" />
+        <LinearLayout android:orientation="horizontal" android:paddingTop="8.0dp" android:layout_width="match_parent" android:layout_height="0.0dp" android:baselineAligned="false" android:layout_weight="1.0" android:paddingStart="14.0dp" android:paddingEnd="14.0dp">
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="5.0" android:layout_marginEnd="6.0dp">
+                <androidx.core.widget.NestedScrollView android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:overScrollMode="never">
+                    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <LinearLayout android:orientation="vertical" android:background="@drawable/bg_glass_section" android:paddingTop="12.0dp" android:paddingBottom="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="14.0dp" android:paddingEnd="14.0dp">
+                            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/bg_slider_metadata_chip" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="8.0dp" android:paddingEnd="8.0dp">
+                                    <ImageView android:layout_width="12.0dp" android:layout_height="12.0dp" android:src="@drawable/ic_theaters_outline" app:tint="@android:color/white" />
+                                    <TextView android:textSize="9.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:id="@id/phase_chip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cinema_selection_badge" android:layout_marginStart="5.0dp" />
+                                </LinearLayout>
+                                <TextView android:textSize="9.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:ellipsize="end" android:id="@id/room_code_chip" android:background="@drawable/bg_slider_metadata_chip" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Sala ABCD12" android:maxLines="1" android:paddingStart="8.0dp" android:paddingEnd="8.0dp" android:layout_marginStart="6.0dp" />
+                            </LinearLayout>
+                            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:id="@id/status_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/cinema_selection_title" />
+                            <TextView android:textSize="11.0sp" android:textColor="#afc3d9" android:id="@id/status_subtitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/cinema_selection_subtitle" />
+                        </LinearLayout>
+                        <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/bg_glass_tile" android:paddingTop="12.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:paddingStart="14.0dp" android:paddingEnd="14.0dp">
+                            <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:id="@id/ready_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cinema_ready_count_default" />
+                            <ProgressBar android:id="@id/progressBar" android:layout_width="match_parent" android:layout_height="3.0dp" android:layout_marginTop="8.0dp" android:indeterminate="false" android:progressTint="@color/colorAccent" android:indeterminateTint="@color/colorPrimary" style="@style/Widget.AppCompat.ProgressBar.Horizontal" />
+                        </LinearLayout>
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/bg_glass_tile" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:paddingStart="12.0dp" android:paddingEnd="12.0dp">
+                            <FrameLayout android:background="@drawable/bg_reflective_accent_icon" android:layout_width="28.0dp" android:layout_height="28.0dp">
+                                <ImageView android:layout_gravity="center" android:layout_width="14.0dp" android:layout_height="14.0dp" android:src="@drawable/outline_groups_3_24" app:tint="@android:color/white" />
+                            </FrameLayout>
+                            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="8.0dp">
+                                <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:id="@id/pending_count" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/cinema_selection_pending_default" />
+                                <TextView android:textSize="10.0sp" android:textColor="#afc3d9" android:id="@id/selection_hint" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/cinema_selection_minimal_hint" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                </androidx.core.widget.NestedScrollView>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:background="@drawable/bg_glass_section" android:paddingTop="12.0dp" android:paddingBottom="12.0dp" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="7.0" android:paddingStart="14.0dp" android:paddingEnd="14.0dp" android:layout_marginStart="6.0dp">
+                <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/cinema_participants_title" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/cinema_selection_participants_rv" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="8.0dp" android:layout_weight="1.0" android:overScrollMode="never" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/action_bar" android:background="@drawable/bg_glass_section" android:paddingTop="8.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="14.0dp" android:paddingEnd="14.0dp">
+            <Button android:textSize="12.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:ellipsize="end" android:gravity="center" android:id="@id/salir_sala" android:background="@drawable/bg_player_action" android:layout_width="0.0dp" android:layout_height="44.0dp" android:minWidth="0.0dp" android:text="@string/cinema_leave_room_cta" android:maxLines="1" android:layout_weight="1.0" android:textAllCaps="false" android:paddingStart="8.0dp" android:paddingEnd="8.0dp" android:layout_marginEnd="6.0dp" />
+            <Button android:textSize="12.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:ellipsize="end" android:gravity="center" android:id="@id/copiar_odigo" android:background="@drawable/bg_player_action_accent" android:layout_width="0.0dp" android:layout_height="44.0dp" android:minWidth="0.0dp" android:text="@string/cinema_playback_waiting_cta" android:maxLines="1" android:layout_weight="1.0" android:textAllCaps="false" android:paddingStart="8.0dp" android:paddingEnd="8.0dp" android:layout_marginStart="6.0dp" />
+        </LinearLayout>
+    </LinearLayout>
+    <FrameLayout android:id="@id/loading_overlay" android:background="#cc151515" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <FrameLayout android:layout_width="56.0dp" android:layout_height="56.0dp">
+                <View android:layout_gravity="center" android:background="@drawable/bg_glass_icon_circle" android:layout_width="48.0dp" android:layout_height="48.0dp" />
+                <ProgressBar android:layout_gravity="center" android:layout_width="24.0dp" android:layout_height="24.0dp" android:indeterminate="true" android:indeterminateTint="@color/colorAccent" />
+            </FrameLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="16.0dp">
+                <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:id="@id/loading_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cinema_starting_playback" />
+                <TextView android:textSize="11.0sp" android:textColor="#afc3d9" android:id="@id/loading_hint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/cinema_starting_playback_hint" />
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+</FrameLayout>

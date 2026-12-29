@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/black_window" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:background="@drawable/fondo_combinado" android:layout_width="match_parent" android:layout_height="550.0dp" />
+    <androidx.core.widget.NestedScrollView android:id="@id/adult_settings_scroll" android:paddingBottom="96.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:id="@id/fullScreenBar" android:paddingTop="44.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="16.0dp" android:paddingEnd="16.0dp">
+            <RelativeLayout android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_toStartOf="@id/buscar" android:layout_alignParentStart="true">
+                    <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="#ffb9c8" android:id="@id/adult_settings_badge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/adult_mode_settings_badge" android:alpha="0.9" android:textAllCaps="true" android:letterSpacing="0.12" />
+                    <TextView android:textSize="32.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/adult_mode_settings_title" />
+                </LinearLayout>
+                <ImageButton android:id="@id/buscar" android:background="?selectableItemBackgroundBorderless" android:layout_width="46.0dp" android:layout_height="46.0dp" android:layout_centerVertical="true" android:contentDescription="@string/search" android:layout_alignParentEnd="true" app:srcCompat="@drawable/ic_search_white" app:tint="@color/white" />
+            </RelativeLayout>
+            <TextView android:textSize="13.0sp" android:textColor="#b5b0b6" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/adult_mode_settings_subtitle" />
+            <LinearLayout android:orientation="horizontal" android:paddingTop="14.0dp" android:paddingBottom="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp">
+                <LinearLayout android:id="@id/quick_adult_pin" style="@style/SettingsQuickItem">
+                    <ImageView android:src="@drawable/outline_lock_24" android:backgroundTint="#ec407a" app:tint="@color/white" style="@style/SettingsQuickIcon" />
+                    <TextView android:text="@string/adult_mode_security_title" style="@style/SettingsQuickLabel" />
+                </LinearLayout>
+                <LinearLayout android:id="@id/quick_adult_preview" style="@style/SettingsQuickItem">
+                    <ImageView android:src="@drawable/play_24" android:backgroundTint="#7e57c2" app:tint="@color/white" style="@style/SettingsQuickIcon" />
+                    <TextView android:id="@id/adult_settings_quick_home_label" android:text="@string/adult_preview_badge" style="@style/SettingsQuickLabel" />
+                </LinearLayout>
+                <LinearLayout android:id="@id/quick_adult_data" style="@style/SettingsQuickItem">
+                    <ImageView android:src="@drawable/ic_twotone_delete_sweep_24" android:backgroundTint="#ef5350" app:tint="@color/white" style="@style/SettingsQuickIcon" />
+                    <TextView android:text="@string/adult_mode_data_title" style="@style/SettingsQuickLabel" />
+                </LinearLayout>
+            </LinearLayout>
+            <TextView android:text="@string/adult_mode_security_title" style="@style/SettingsGroupHeader" />
+            <LinearLayout android:orientation="vertical" android:id="@id/adult_security_group" android:background="@drawable/bg_glass_metric" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout style="@style/SettingsRow.NoRipple">
+                    <ImageView android:src="@drawable/outline_lock_24" android:backgroundTint="#ec407a" app:tint="@color/white" style="@style/SettingsTile" />
+                    <LinearLayout style="@style/SettingsRowText">
+                        <TextView android:text="@string/adult_mode_setting_require_pin" style="@style/SettingsRowTitle" />
+                        <TextView android:id="@id/adult_pin_summary" android:text="@string/adult_mode_pin_summary_missing" style="@style/SettingsRowSubtitle" />
+                    </LinearLayout>
+                    <androidx.appcompat.widget.SwitchCompat android:id="@id/switch_require_pin" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <View style="@style/SettingsDivider" />
+                <LinearLayout style="@style/SettingsRow.NoRipple">
+                    <ImageView android:src="@drawable/ic_info_blue" android:backgroundTint="#ab47bc" app:tint="@color/white" style="@style/SettingsTile" />
+                    <LinearLayout style="@style/SettingsRowText">
+                        <TextView android:text="@string/adult_mode_setting_exit_confirmation" style="@style/SettingsRowTitle" />
+                        <TextView android:text="@string/adult_mode_security_subtitle" style="@style/SettingsRowSubtitle" />
+                    </LinearLayout>
+                    <androidx.appcompat.widget.SwitchCompat android:id="@id/switch_exit_confirmation" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <View style="@style/SettingsDivider" />
+                <Button android:textStyle="bold" android:textColor="@color/white" android:id="@id/button_change_pin" android:background="@drawable/bg_btn_section_details" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginTop="12.0dp" android:text="@string/adult_mode_setting_change_pin" android:textAllCaps="false" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" />
+                <Button android:textStyle="bold" android:textColor="#b3ffffff" android:id="@id/button_reset_pin" android:background="@drawable/bg_button_secondary" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginTop="10.0dp" android:layout_marginBottom="12.0dp" android:text="@string/adult_mode_setting_reset_pin" android:textAllCaps="false" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" />
+            </LinearLayout>
+            <TextView android:text="@string/adult_mode_home_controls_title" style="@style/SettingsGroupHeader" />
+            <LinearLayout android:orientation="vertical" android:id="@id/adult_home_group" android:background="@drawable/bg_glass_metric" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout style="@style/SettingsRow.NoRipple">
+                    <ImageView android:src="@drawable/ic_baseline_history_24" android:backgroundTint="#42a5f5" app:tint="@color/white" style="@style/SettingsTile" />
+                    <LinearLayout style="@style/SettingsRowText">
+                        <TextView android:text="@string/adult_mode_setting_show_continue" style="@style/SettingsRowTitle" />
+                        <TextView android:text="@string/adult_mode_continue_subtitle" style="@style/SettingsRowSubtitle" />
+                    </LinearLayout>
+                    <androidx.appcompat.widget.SwitchCompat android:id="@id/switch_show_continue" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <View style="@style/SettingsDivider" />
+                <LinearLayout style="@style/SettingsRow.NoRipple">
+                    <ImageView android:src="@drawable/ic_search_white" android:backgroundTint="#29a9eb" app:tint="@color/white" style="@style/SettingsTile" />
+                    <LinearLayout style="@style/SettingsRowText">
+                        <TextView android:text="@string/adult_mode_setting_show_search" style="@style/SettingsRowTitle" />
+                        <TextView android:text="@string/search_input_hint" style="@style/SettingsRowSubtitle" />
+                    </LinearLayout>
+                    <androidx.appcompat.widget.SwitchCompat android:id="@id/switch_show_search" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <View android:id="@id/adult_settings_tiktok_divider" style="@style/SettingsDivider" />
+                <LinearLayout android:id="@id/adult_settings_tiktok_row" style="@style/SettingsRow.NoRipple">
+                    <ImageView android:src="@drawable/play_24" android:backgroundTint="#ff7043" app:tint="@color/white" style="@style/SettingsTile" />
+                    <LinearLayout style="@style/SettingsRowText">
+                        <TextView android:text="@string/adult_mode_setting_show_tiktok" style="@style/SettingsRowTitle" />
+                        <TextView android:text="@string/adult_mode_tiktok_nav" style="@style/SettingsRowSubtitle" />
+                    </LinearLayout>
+                    <androidx.appcompat.widget.SwitchCompat android:id="@id/switch_show_tiktok_shortcut" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <View style="@style/SettingsDivider" />
+                <LinearLayout style="@style/SettingsRow.NoRipple">
+                    <ImageView android:src="@drawable/list_new_icon" android:backgroundTint="#66bb6a" app:tint="@color/white" style="@style/SettingsTile" />
+                    <LinearLayout style="@style/SettingsRowText">
+                        <TextView android:text="@string/adult_mode_setting_show_genres" style="@style/SettingsRowTitle" />
+                        <TextView android:text="@string/adult_mode_genre_subtitle" style="@style/SettingsRowSubtitle" />
+                    </LinearLayout>
+                    <androidx.appcompat.widget.SwitchCompat android:id="@id/switch_show_genres" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <View android:id="@id/adult_settings_preview_divider" style="@style/SettingsDivider" />
+                <LinearLayout android:id="@id/adult_settings_preview_row" style="@style/SettingsRow.NoRipple">
+                    <ImageView android:src="@drawable/ic_baseline_video_library_24" android:backgroundTint="#7e57c2" app:tint="@color/white" style="@style/SettingsTile" />
+                    <LinearLayout style="@style/SettingsRowText">
+                        <TextView android:text="@string/adult_mode_setting_show_preview" style="@style/SettingsRowTitle" />
+                        <TextView android:text="@string/adult_mode_setting_show_preview_subtitle" style="@style/SettingsRowSubtitle" />
+                    </LinearLayout>
+                    <androidx.appcompat.widget.SwitchCompat android:id="@id/switch_show_preview" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+            </LinearLayout>
+            <TextView android:text="@string/adult_mode_data_title" style="@style/SettingsGroupHeader" />
+            <LinearLayout android:orientation="vertical" android:id="@id/adult_data_group" android:background="@drawable/bg_glass_metric" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <Button android:textStyle="bold" android:textColor="@color/white" android:id="@id/button_clear_continue" android:background="@drawable/bg_btn_section_details" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginTop="12.0dp" android:text="@string/adult_mode_setting_clear_continue" android:textAllCaps="false" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" />
+                <Button android:textStyle="bold" android:textColor="#b3ffffff" android:id="@id/button_clear_favorites" android:background="@drawable/bg_button_secondary" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginTop="10.0dp" android:layout_marginBottom="12.0dp" android:text="@string/adult_mode_setting_clear_favorites" android:textAllCaps="false" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</FrameLayout>

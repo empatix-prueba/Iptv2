@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textSize="13.0sp" android:textColor="@color/live_deco_category_text" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/live_touch_category_name" android:background="@drawable/bg_live_deco_row" android:layout_width="match_parent" android:layout_height="44.0dp" android:layout_marginBottom="2.0dp" android:maxLines="1" android:paddingStart="14.0dp" android:paddingEnd="8.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" />
